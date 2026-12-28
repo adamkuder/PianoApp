@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PianoApp.Android/PianoApp.Android.csproj">
+      <Deploy Project="true" />
+    </Project>
+    <Project Path="src/PianoApp.Core/PianoApp.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PianoApp.Tests/PianoApp.Tests.csproj" />
+  </Folder>
+</Solution>

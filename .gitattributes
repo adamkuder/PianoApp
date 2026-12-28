@@ -1,0 +1,10 @@
+* text=auto
+*.mxl binary
+*.mscz binary
+*.mid binary
+*.midi binary
+*.wav binary
+*.mp3 binary
+*.otf binary
+*.png binary
+*.gif binary

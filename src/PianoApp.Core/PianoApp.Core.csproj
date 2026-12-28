@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Scores/Piano-Man.musicxml" />
+    <EmbeddedResource Include="Scores/Repertoire/*.mxl" LogicalName="Repertoire.%(Filename).mxl" />
+    <EmbeddedResource Include="Scores/Cant-Help-Falling-in-Love.musicxml" />
+    <EmbeddedResource Include="Localization/messages.json" />
+  </ItemGroup>
+</Project>

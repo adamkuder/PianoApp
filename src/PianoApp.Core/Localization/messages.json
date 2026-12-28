@@ -1,0 +1,3353 @@
+{
+  "NoticeFragments": [
+    "Partia fortepianu z dostarczonego PDF: 23 takty, metrum 12/8. ",
+    "Prawa ręka = środkowa pięciolinia oryginału, lewa = dolna. Osobna górna partia wokalna nie jest grana przez ręce. ",
+    "PDF nie podaje tempa: ustawiono ćwierćnutę = 90 BPM (60 ćwierćnut z kropką/min); tempo możesz zmienić w opcjach. ",
+    "Zapis odtwarzany raz, w kolejności zapisanych taktów, bez dodatkowych powtórzeń zwrotek wynikających z tekstu.",
+    "Opracowanie z dostarczonego PDF SheetMusicGo: 90 taktów, metrum 3/4, tempo 152. ",
+    "Prawa ręka = górna pięciolinia, lewa = dolna, również po zmianie klucza. ",
+    "Zachowane długości i wiązania nut. Pedał, dynamika, końcowe ritardando i fermata nie są odtwarzane.",
+    " Podział rąk został skorygowany ręcznie.",
+    "Ręce według nazw ścieżek LH/RH lub Left/Right; bez nazw przybliżony próg C4. Ścieżki i kanały można przypisać ręcznie w Opcje → Podział rąk. Używane pierwsze tempo; zmiany tempa i pedał nie są oceniane.",
+    "MuseScore: ręce według pięciolinii partii (górna prawa, dolna lewa), niezależnie od wysokości nut. ",
+    "Wczytano partie fortepianu; pozostałe instrumenty pominięto. ",
+    "Nie rozpoznano partii fortepianu; wczytano wszystkie partie. ",
+    "Stałe pierwsze tempo. Repetycje i ozdobniki nie są rozwijane; dynamika i pedał nie są odtwarzane. Podział można poprawić w opcjach.",
+    "Ręce: w partii wielopięcioliniowej 1 = prawa, 2 = lewa; w pojedynczej: nazwa LH/RH, początkowy klucz, na końcu próg C4. To przypisanie pomocnicze, zwłaszcza przy krzyżowaniu rąk. Korekta: Opcje → Podział rąk. Stałe tempo; repetycje i ozdobniki nie są rozwijane.",
+    "Rytm umowny: znak = ½ uderzenia, {…} = ¼, -, – i — = pauza. Ręce rozdzielone według wysokości dźwięku."
+  ],
+  "Messages": {
+    "Pierwszy błąd w takcie {0}": [
+      "First mistake in measure {0}",
+      "Primer error en el compás {0}",
+      "Première erreur à la mesure {0}",
+      "Erster Fehler in Takt {0}",
+      "最初のミスは第{0}小節です"
+    ],
+    "Powtórka po pomyłkach": [
+      "Retry after mistakes",
+      "Repetición tras errores",
+      "Reprise après des erreurs",
+      "Wiederholung nach Fehlern",
+      "ミスしたときの弾き直し"
+    ],
+    "Błędne nuty z rzędu": [
+      "Wrong notes in a row",
+      "Notas incorrectas seguidas",
+      "Fausses notes consécutives",
+      "Falsche Noten in Folge",
+      "連続で間違えた音符の数"
+    ],
+    "0 · wyłączone": [
+      "0 · Off",
+      "0 · Desactivado",
+      "0 · Désactivé",
+      "0 · Aus",
+      "0・オフ"
+    ],
+    "Takty do powtórki": [
+      "Measures to repeat",
+      "Compases para repetir",
+      "Mesures à rejouer",
+      "Takte zum Wiederholen",
+      "弾き直す小節数"
+    ],
+    "Każda nuta liczy się raz. Takty liczymy wstecz od pierwszego błędu. 0 wyłącza okno.": [
+      "Each note counts once. Measures are counted back from the first mistake. Set the threshold to 0 to turn off the prompt.",
+      "Cada nota cuenta una sola vez. Los compases se cuentan hacia atrás desde el primer error. Elige 0 para desactivar el aviso.",
+      "Chaque note compte une seule fois. Les mesures sont comptées à rebours à partir de la première erreur. Choisissez 0 pour désactiver la suggestion.",
+      "Jede Note zählt nur einmal. Die Takte werden vom ersten Fehler an rückwärts gezählt. Bei 0 erscheint keine Abfrage.",
+      "同じ音符のミスは1回だけ数えます。最初に間違えた小節からさかのぼって数えます。0に設定すると確認画面は表示されません。"
+    ],
+    "Głośność efektu": [
+      "Sound effect volume",
+      "Volumen del efecto de sonido",
+      "Volume de l’effet sonore",
+      "Lautstärke des Soundeffekts",
+      "効果音の音量"
+    ],
+    "Przesuń suwak, aby odsłuchać efekt. 0% wycisza tylko dźwięk.": [
+      "Move the slider to preview the effect. 0% mutes only the sound.",
+      "Mueve el control para escuchar el efecto. El 0% silencia solo el sonido.",
+      "Déplacez le curseur pour écouter l’effet. À 0 %, seul le son est coupé.",
+      "Bewege den Regler, um den Effekt zu hören. Bei 0 % ist nur der Ton aus.",
+      "スライダーを動かすと効果音を試聴できます。0%にすると音だけがオフになります。"
+    ],
+    "Graj dalej": [
+      "Keep playing",
+      "Seguir tocando",
+      "Continuer",
+      "Weiterspielen",
+      "続ける"
+    ],
+    "Powtórz od taktu {0}": [
+      "Retry from measure {0}",
+      "Repetir desde el compás {0}",
+      "Reprendre à la mesure {0}",
+      "Ab Takt {0} wiederholen",
+      "第{0}小節から弾き直す"
+    ],
+    "Odliczanie przed grą": [
+      "Countdown before playing",
+      "Cuenta atrás antes de tocar",
+      "Compte à rebours avant de jouer",
+      "Countdown vor dem Spielen",
+      "演奏前のカウントダウン"
+    ],
+    "0 s · od razu": [
+      "0 s · Start now",
+      "0 s · Al instante",
+      "0 s · Immédiat",
+      "0 s · Sofort",
+      "0秒・すぐに開始"
+    ],
+    "0–10 s dla wszystkich utworów i lekcji.": [
+      "0–10 s for all songs and lessons.",
+      "De 0 a 10 s para todas las piezas y lecciones.",
+      "De 0 à 10 s pour tous les morceaux et toutes les leçons.",
+      "0–10 s für alle Stücke und Lektionen.",
+      "全曲とすべてのレッスンに適用されます（0〜10秒）。"
+    ],
+    "Start za {0} s": [
+      "Starts in {0} s",
+      "Inicio en {0} s",
+      "Début dans {0} s",
+      "Start in {0} s",
+      "開始まで{0}秒"
+    ],
+    "lub naciśnij klawisz": [
+      "or press a key",
+      "o pulsa una tecla",
+      "ou jouez une note",
+      "oder Taste drücken",
+      "または鍵盤を押す"
+    ],
+  "Menuet G-dur": [
+    "Minuet in G major",
+    "Minueto en sol mayor",
+    "Menuet en sol majeur",
+    "Menuett G-Dur",
+    "メヌエット ト長調"
+  ],
+  "Zaznacz pierwsze uderzenie. Posłuchaj, jak przy powtórzeniu zmienia się Twoje frazowanie.": [
+    "Accent the first beat. Listen to the way your phrasing changes on the repeat.",
+    "Acentúa el primer tiempo. Escucha cómo cambia tu fraseo al repetir.",
+    "Marque le premier temps. Écoute comment ton phrasé change à la reprise.",
+    "Betone den ersten Schlag. Achte darauf, wie sich deine Phrasierung bei der Wiederholung verändert.",
+    "1拍目を強調します。繰り返すときにフレーズの表情がどう変わるか聴きましょう。"
+  ],
+  "Gymnopédie nr 1": [
+    "Gymnopédie No. 1",
+    "Gymnopédie n.º 1",
+    "Gymnopédie nº 1",
+    "Gymnopédie Nr. 1",
+    "ジムノペディ 第1番"
+  ],
+  "Zagraj bas na raz i przenieś rękę do akordu na dwa. Melodię prowadź spokojnie ponad akordami.": [
+    "Play the bass on beat one, then move to the chord on beat two. Keep the melody flowing gently above the chords.",
+    "Toca el bajo en el primer tiempo y desplaza la mano al acorde en el segundo. Deja que la melodía fluya sobre los acordes.",
+    "Joue la basse sur le premier temps et déplace la main vers l’accord sur le deuxième. Fais chanter la mélodie au-dessus des accords.",
+    "Spiele auf eins den Bass und wechsle auf zwei zum Akkord. Lass die Melodie ruhig darüber fließen.",
+    "1拍目で低音を弾き、2拍目で和音に移動します。和音の上で旋律を穏やかに歌わせましょう。"
+  ],
+  "Preludium C-dur": [
+    "Prelude in C major",
+    "Preludio en do mayor",
+    "Prélude en do majeur",
+    "Präludium C-Dur",
+    "前奏曲 ハ長調"
+  ],
+  "Najpierw odczytaj układ akordu. Połącz obie ręce w jeden równy ciąg szesnastek.": [
+    "Read the chord shape first. Join both hands in one steady stream of sixteenth notes.",
+    "Identifica primero el acorde. Une ambas manos en una serie regular de semicorcheas.",
+    "Repère d’abord la position de l’accord. Enchaîne les doubles croches régulièrement entre les deux mains.",
+    "Erfasse zuerst den Akkordgriff. Verbinde die Sechzehntel beider Hände zu einer gleichmäßigen Folge.",
+    "先に和音の形を読み取ります。両手の十六分音符をなめらかにつなげましょう。"
+  ],
+  "Preludium e-moll": [
+    "Prelude in E minor",
+    "Preludio en mi menor",
+    "Prélude en mi mineur",
+    "Präludium e-Moll",
+    "前奏曲 ホ短調"
+  ],
+  "Zagraj powoli akordy lewej ręki. Zwróć uwagę, który głos przesuwa się o półton.": [
+    "Play the left-hand chords slowly. Notice which voice moves by a semitone.",
+    "Toca despacio los acordes de la izquierda. Observa qué voz se mueve un semitono.",
+    "Joue lentement les accords de la main gauche. Repère la voix qui se déplace d’un demi-ton.",
+    "Spiele die Akkorde der linken Hand langsam. Achte darauf, welche Stimme sich um einen Halbton bewegt.",
+    "左手の和音をゆっくり弾き、半音ずつ動く声部を探しましょう。"
+  ],
+  "Dla Elizy": [
+    "Für Elise",
+    "Para Elisa",
+    "Lettre à Élise",
+    "Für Elise",
+    "エリーゼのために"
+  ],
+  "Ćwicz zmianę pozycji po ostatniej nucie każdej grupy. Repetycje i oba zakończenia są rozpisane.": [
+    "Practise changing position after the last note of each group. Repeats and both endings are written out.",
+    "Practica el cambio de posición tras la última nota de cada grupo. Las repeticiones y los dos finales están escritos íntegramente.",
+    "Travaille le changement de position après la dernière note de chaque groupe. Les reprises et les deux fins sont écrites en toutes notes.",
+    "Übe den Lagenwechsel nach dem letzten Ton jeder Gruppe. Wiederholungen und beide Schlüsse sind ausgeschrieben.",
+    "各グループの最後の音で位置を移す練習をしましょう。繰り返しと2通りの終わり方は演奏順に記譜されています。"
+  ],
+  "Sonata księżycowa • część I": [
+    "Moonlight Sonata • movement I",
+    "Claro de luna • movimiento I",
+    "Sonate au clair de lune • mouvement I",
+    "Mondscheinsonate • Satz I",
+    "月光ソナタ • 第1楽章"
+  ],
+  "Utrzymaj równy ruch triol. Zagraj górny głos wyraźniej i przygotuj skoki basu.": [
+    "Keep the triplets even. Bring out the top voice and prepare the bass leaps.",
+    "Mantén regulares los tresillos. Destaca la voz superior y prepara los saltos del bajo.",
+    "Garde des triolets réguliers. Fais ressortir la voix supérieure et prépare les sauts de basse.",
+    "Spiele die Triolen gleichmäßig. Hebe die Oberstimme hervor und bereite die Sprünge im Bass vor.",
+    "三連符の速さをそろえ、上声を際立たせて低音の跳躍を準備しましょう。"
+  ],
+  "Nokturn Es-dur": [
+    "Nocturne in E-flat major",
+    "Nocturno en mi bemol mayor",
+    "Nocturne en mi bémol majeur",
+    "Nocturne Es-Dur",
+    "夜想曲 変ホ長調"
+  ],
+  "Najpierw zagraj bas i akordy lewej ręki. Dodaj melodię, dzieląc długie przebiegi na małe grupy.": [
+    "Start with the bass and left-hand chords. Add the melody, breaking long runs into small groups.",
+    "Empieza con el bajo y los acordes de la izquierda. Añade la melodía dividiendo los pasajes largos en grupos pequeños.",
+    "Commence par la basse et les accords de la main gauche. Ajoute la mélodie en divisant les longs traits en petits groupes.",
+    "Spiele zuerst den Bass und die Akkorde links. Nimm dann die Melodie dazu und teile lange Läufe in kleine Gruppen.",
+    "まず左手で低音と和音を弾きます。長いパッセージは小さく区切り、旋律を加えましょう。"
+  ],
+  "Preludium c-moll": [
+    "Prelude in C minor",
+    "Preludio en do menor",
+    "Prélude en do mineur",
+    "Präludium c-Moll",
+    "前奏曲 ハ短調"
+  ],
+  "Graj obie partie szesnastek równocześnie. Przed zmianą figury przygotuj nowy układ dłoni.": [
+    "Align the sixteenth notes in both hands. Prepare the new hand shape before each change of pattern.",
+    "Sincroniza las semicorcheas de ambas manos. Prepara la nueva posición antes de cada cambio de figura.",
+    "Synchronise les doubles croches des deux mains. Prépare la nouvelle position avant chaque changement de motif.",
+    "Spiele die Sechzehntel beider Hände gleichzeitig. Bereite die neue Handstellung vor jedem Figurenwechsel vor.",
+    "両手の十六分音符をそろえます。音型が変わる前に次の手の形を準備しましょう。"
+  ],
+  "Połącz przećwiczone fragmenty. Zagraj cały utwór od początku do końca obiema rękami.": [
+    "Join the sections you practised. Play the entire piece with both hands from start to finish.",
+    "Une las secciones que has practicado. Toca la pieza completa con las dos manos de principio a fin.",
+    "Enchaîne les passages travaillés. Joue tout le morceau à deux mains du début à la fin.",
+    "Verbinde die geübten Abschnitte. Spiele das ganze Stück mit beiden Händen von Anfang bis Ende.",
+    "練習した部分をつなぎ、最初から最後まで両手で通して弾きましょう。"
+  ],
+  "Sto lat": [
+    "Sto lat",
+    "Sto lat",
+    "Sto lat",
+    "Sto lat",
+    "スト・ラト"
+  ],
+  "Zagraj powtórzenia krótko. W drugiej połowie przygotuj skok z G na wysokie C.": [
+    "Keep repeated notes short. Prepare the leap from G to high C in the second half.",
+    "Toca cortas las notas repetidas. En la segunda mitad prepara el salto de sol a do agudo.",
+    "Joue brièvement les notes répétées. Dans la seconde moitié, prépare le saut du sol au do aigu.",
+    "Spiele wiederholte Töne kurz. Bereite in der zweiten Hälfte den Sprung vom G zum hohen C vor.",
+    "繰り返す音は短く弾き、後半はソから高いドへの跳躍を準備しましょう。"
+  ],
+  "Happy Birthday to You": [
+    "Happy Birthday to You",
+    "Cumpleaños feliz",
+    "Joyeux anniversaire",
+    "Happy Birthday to You",
+    "ハッピーバースデー"
+  ],
+  "Zacznij od dwóch krótkich nut po pauzie. W szóstym takcie przenieś G o oktawę w górę.": [
+    "Start with two short notes after the rest. In bar 6 jump up an octave from G.",
+    "Empieza con dos notas cortas después del silencio. En el compás 6 sube una octava desde sol.",
+    "Commence par deux notes courtes après le silence. À la mesure 6, monte d’une octave à partir du sol.",
+    "Beginne nach der Pause mit zwei kurzen Tönen. Springe in Takt 6 vom G eine Oktave nach oben.",
+    "休符の後に短い音を2つ弾きます。6小節目でソから1オクターブ上に跳びましょう。"
+  ],
+  "Amazing Grace": [
+    "Amazing Grace",
+    "Sublime gracia",
+    "Amazing Grace",
+    "Amazing Grace",
+    "アメイジング・グレイス"
+  ],
+  "Wejdź na G po dwóch uderzeniach ciszy. Wydłużaj końce fraz, utrzymując bas na raz.": [
+    "Enter on G after two beats of rest. Stretch the phrase endings and play the bass on beat one.",
+    "Entra en sol tras dos tiempos de silencio. Alarga los finales de frase y toca el bajo en el primer tiempo.",
+    "Entre sur le sol après deux temps de silence. Allonge les fins de phrase et joue la basse sur le premier temps.",
+    "Setze nach zwei Schlägen Pause auf G ein. Dehne die Phrasenenden und spiele den Bass auf eins.",
+    "2拍休んでソから入ります。フレーズの最後は長く伸ばし、低音は1拍目に弾きましょう。"
+  ],
+  "Cicha noc": [
+    "Silent Night",
+    "Noche de paz",
+    "Douce nuit",
+    "Stille Nacht",
+    "きよしこの夜"
+  ],
+  "W każdym takcie poczuj dwa duże uderzenia. Zagraj drugi dźwięk melodii lekko i krótko.": [
+    "Feel two main beats per bar. Play the second note of the melody lightly and briefly.",
+    "Siente dos pulsos grandes por compás. Toca la segunda nota de la melodía corta y ligera.",
+    "Sens deux grandes pulsations par mesure. Joue la deuxième note de la mélodie courte et légère.",
+    "Spüre zwei große Schläge pro Takt. Spiele den zweiten Melodieton kurz und leicht.",
+    "1小節を大きく2拍で感じ、旋律の2音目を短く軽く弾きましょう。"
+  ],
+  "Greensleeves": [
+    "Greensleeves",
+    "Greensleeves",
+    "Greensleeves",
+    "Greensleeves",
+    "グリーンスリーブス"
+  ],
+  "Prowadź melodię w metrum 6/8. Przed powrotem do E odczytaj uważnie D♯ i C♯.": [
+    "Keep the melody flowing in 6/8. Look out for D♯ and C♯ before returning to E.",
+    "Mantén la melodía en 6/8. Fíjate en re♯ y do♯ antes de volver a mi.",
+    "Fais avancer la mélodie à 6/8. Repère ré♯ et do♯ avant le retour au mi.",
+    "Führe die Melodie im 6/8-Takt. Achte vor der Rückkehr zum E auf Dis und Cis.",
+    "8分の6拍子で旋律を弾きます。ミに戻る前のレ♯とド♯に注意しましょう。"
+  ],
+  "Takty {0}–{1}": [
+    "Bars {0}–{1}",
+    "Compases {0}–{1}",
+    "Mesures {0}–{1}",
+    "Takte {0}–{1}",
+    "第{0}〜{1}小節"
+  ],
+  "Cały fragment": [
+    "Whole section",
+    "Sección completa",
+    "Passage entier",
+    "Ganzer Abschnitt",
+    "区間全体"
+  ],
+    "8. Przygotowanie do utworów": [
+      "8. Getting ready to play",
+      "8. Preparación para las piezas",
+      "8. Préparation aux morceaux",
+      "8. Vorbereitung auf die Stücke",
+      "8. 曲を弾く準備"
+    ],
+    "9. Znane utwory": [
+      "9. Familiar pieces",
+      "9. Piezas conocidas",
+      "9. Morceaux connus",
+      "9. Bekannte Stücke",
+      "9. おなじみの曲"
+    ],
+    "Rytm z kropką": [
+      "Dotted rhythm",
+      "Ritmo con puntillo",
+      "Rythme pointé",
+      "Punktierter Rhythmus",
+      "付点のリズム"
+    ],
+    "Policz trzy ósemki na długi dźwięk. Krótką nutę zagraj tuż przed kolejnym uderzeniem.": [
+      "Count three eighth notes for the long note. Play the short note just before the next beat.",
+      "Cuenta tres corcheas para la nota larga. Toca la corta justo antes del siguiente pulso.",
+      "Compte trois croches pour la note longue. Joue la note courte juste avant le temps suivant.",
+      "Zähle für den langen Ton drei Achtel. Spiele den kurzen Ton direkt vor dem nächsten Schlag.",
+      "長い音は八分音符3つ分です。次の拍の直前に短い音を弾きましょう。"
+    ],
+    "Bas i dwudźwięki na trzy": [
+      "Bass and double stops in triple time",
+      "Bajo y notas dobles en tres tiempos",
+      "Basse et doubles notes à trois temps",
+      "Bass und Zweiklänge im Dreiertakt",
+      "3拍子の低音と重音"
+    ],
+    "W lewej ręce zagraj bas na raz i dwa lekkie dwudźwięki na dwa i trzy. Prawą prowadź melodię.": [
+      "Play the bass on beat one and light double stops on two and three with your left hand. Let the right hand sing the melody.",
+      "Toca el bajo en el primer tiempo y dos notas juntas suavemente en el segundo y el tercero con la izquierda. Lleva la melodía con la derecha.",
+      "À gauche, joue la basse sur le premier temps et deux notes ensemble en douceur sur les deux suivants. Chante la mélodie à droite.",
+      "Spiele links den Bass auf eins und leichte Zweiklänge auf zwei und drei. Führe rechts die Melodie.",
+      "左手は1拍目に低音、2拍目と3拍目に軽く重音を弾きます。右手は旋律を弾きましょう。"
+    ],
+    "Pytanie i odpowiedź": [
+      "Call and response",
+      "Pregunta y respuesta",
+      "Question et réponse",
+      "Frage und Antwort",
+      "問いと答え"
+    ],
+    "Lewa ręka zaczyna każdy takt. Odpowiedz prawą bez przerwy między ostatnią a pierwszą ósemką.": [
+      "Start each bar with your left hand. Answer with your right, keeping the eighth notes flowing across the hand change.",
+      "Empieza cada compás con la izquierda. Responde con la derecha sin interrumpir las corcheas al cambiar de mano.",
+      "Commence chaque mesure à gauche. Réponds à droite sans interrompre le mouvement des croches.",
+      "Beginne jeden Takt links. Antworte rechts und spiele die Achtel beim Handwechsel ohne Pause weiter.",
+      "各小節を左手で始め、八分音符の流れを止めずに右手で応えましょう。"
+    ],
+    "Łańcuch szesnastek": [
+      "A chain of sixteenth notes",
+      "Cadena de semicorcheas",
+      "Suite de doubles croches",
+      "Sechzehntelkette",
+      "連続する十六分音符"
+    ],
+    "Podziel każde uderzenie na cztery równe części. Graj po dwa dźwięki lewą i dwa prawą ręką.": [
+      "Divide each beat into four equal parts. Play two notes with your left hand and two with your right.",
+      "Divide cada pulso en cuatro partes iguales. Toca dos notas con la izquierda y dos con la derecha.",
+      "Divise chaque temps en quatre parties égales. Joue deux notes à gauche et deux à droite.",
+      "Teile jeden Schlag in vier gleiche Teile. Spiele zwei Töne links und zwei rechts.",
+      "1拍を4等分し、左手で2音、右手で2音ずつ弾きましょう。"
+    ],
+    "Melodia tradycyjna": [
+      "Traditional melody",
+      "Melodía tradicional",
+      "Mélodie traditionnelle",
+      "Volksweise",
+      "伝承曲"
+    ],
+    "Panie Janie": [
+      "Frère Jacques",
+      "Fray Santiago",
+      "Frère Jacques",
+      "Bruder Jakob",
+      "フレール・ジャック"
+    ],
+    "Powtórz każdą frazę dwa razy. W piątym takcie zmieść cztery ósemki w dwóch uderzeniach.": [
+      "Play each phrase twice. In bar 5 fit four eighth notes into two beats.",
+      "Toca cada frase dos veces. En el compás 5 toca cuatro corcheas en dos tiempos.",
+      "Joue chaque phrase deux fois. À la mesure 5, place quatre croches sur deux temps.",
+      "Spiele jede Phrase zweimal. Verteile in Takt 5 vier Achtel auf zwei Schläge.",
+      "各フレーズを2回ずつ弾きます。5小節目では2拍に八分音符を4つ入れましょう。"
+    ],
+    "Trzymaj C przez cały takt. W ostatnich dwóch taktach zejdź na G i wróć na C.": [
+      "Hold C for a full bar. In the last two bars drop to G and return to C.",
+      "Mantén el do todo el compás. En los dos últimos compases baja a sol y vuelve a do.",
+      "Tiens le do toute la mesure. Dans les deux dernières mesures, descends au sol puis reviens au do.",
+      "Halte das C einen ganzen Takt. Gehe in den letzten zwei Takten zum G hinunter und wieder zum C.",
+      "ドを1小節伸ばします。最後の2小節ではソに下り、ドに戻りましょう。"
+    ],
+    "Zacznij obie partie razem. Na końcu zagraj dźwięki dzwonu w odstępie oktawy.": [
+      "Start both hands together. End with the bells an octave apart.",
+      "Empieza con las dos manos a la vez. Al final toca las campanas a una octava de distancia.",
+      "Commence les deux mains ensemble. Termine en jouant les cloches à une octave d’écart.",
+      "Beginne mit beiden Händen gleichzeitig. Spiele den Glockenklang am Schluss im Oktavabstand.",
+      "両手で同時に始めます。最後の鐘の音は両手で1オクターブ離して弾きましょう。"
+    ],
+    "Mrugaj, gwiazdko": [
+      "Twinkle, Twinkle, Little Star",
+      "Estrellita, ¿dónde estás?",
+      "Ah ! vous dirai-je, maman",
+      "Morgen kommt der Weihnachtsmann",
+      "きらきら星"
+    ],
+    "Przygotuj skok z C na G. W środku utworu dwukrotnie powtórz schodzącą frazę.": [
+      "Prepare the jump from C to G. Repeat the descending phrase twice in the middle.",
+      "Prepara el salto de do a sol. Toca dos veces la frase descendente de la sección central.",
+      "Prépare le saut de do à sol. Joue deux fois la phrase descendante au milieu du morceau.",
+      "Bereite den Sprung von C nach G vor. Spiele die absteigende Phrase im Mittelteil zweimal.",
+      "ドからソへの跳躍を準備します。中間部の下行フレーズは2回弾きましょう。"
+    ],
+    "Zmieniaj bas co dwa uderzenia. Zagraj F tam, gdzie w melodii po raz pierwszy pojawia się A.": [
+      "Change the bass every two beats. Play F on the first A in the melody.",
+      "Cambia el bajo cada dos tiempos. Toca fa cuando aparezca el primer la de la melodía.",
+      "Change de basse tous les deux temps. Joue fa sur le premier la de la mélodie.",
+      "Wechsle den Bass alle zwei Schläge. Spiele F beim ersten A der Melodie.",
+      "2拍ごとに低音を変えます。旋律で最初のラが出るところでファを弾きましょう。"
+    ],
+    "Zagraj trzy części po cztery takty. Ostatnia część powtarza początek.": [
+      "Play three sections of four bars each. The last section repeats the first.",
+      "Toca tres secciones de cuatro compases. La última repite la primera.",
+      "Joue trois parties de quatre mesures. La dernière reprend la première.",
+      "Spiele drei Abschnitte mit je vier Takten. Der letzte wiederholt den ersten.",
+      "4小節ずつ3つの部分に分けて弾きます。最後は冒頭の繰り返しです。"
+    ],
+    "Oda do radości": [
+      "Ode to Joy",
+      "Oda a la alegría",
+      "Ode à la joie",
+      "Ode an die Freude",
+      "歓喜の歌"
+    ],
+    "Porównaj zakończenia fraz w taktach 4 i 8. Dłuższy dźwięk z kropką prowadzi do krótkiej ósemki.": [
+      "Compare the phrase endings in bars 4 and 8. The long dotted note leads into a short eighth note.",
+      "Compara los finales de frase de los compases 4 y 8. A la nota larga con puntillo le sigue una corchea.",
+      "Compare les fins de phrase aux mesures 4 et 8. La note longue pointée mène à une croche.",
+      "Vergleiche die Phrasenenden in Takt 4 und 8. Auf den langen punktierten Ton folgt eine kurze Achtel.",
+      "4小節目と8小節目の終わりを比べます。長い付点音符の後に短い八分音符が続きます。"
+    ],
+    "Zapamiętaj ruch C–G. Od dziewiątego taktu śledź zmiany w basie pod środkową frazą.": [
+      "Memorize the C–G movement. From bar 9 follow the changes in the bass under the middle phrase.",
+      "Memoriza el movimiento do–sol. Desde el compás 9 sigue los cambios del bajo en la frase central.",
+      "Retiens le mouvement do–sol. Dès la mesure 9, suis les changements de basse de la phrase centrale.",
+      "Präge dir die Bewegung C–G ein. Achte ab Takt 9 im Mittelteil auf die Basswechsel.",
+      "ドからソへの動きを覚え、9小節目からは中間部の低音の変化を追いましょう。"
+    ],
+    "Połącz melodię z półnutami w basie. W taktach 10 i 11 nie przyspieszaj na ósemkach.": [
+      "Play the melody over half notes in the bass. Keep the eighth notes steady in bars 10 and 11.",
+      "Toca la melodía sobre las blancas del bajo. Mantén el pulso en las corcheas de los compases 10 y 11.",
+      "Joue la mélodie sur les blanches de la basse. Garde des croches régulières aux mesures 10 et 11.",
+      "Spiele die Melodie über halben Noten im Bass. Bleibe bei den Achteln in Takt 10 und 11 im Tempo.",
+      "低音の二分音符に旋律を重ねます。10、11小節目の八分音符で急がないようにしましょう。"
+    ],
+    "Jingle Bells • refren": [
+      "Jingle Bells • chorus",
+      "Jingle Bells • estribillo",
+      "Vive le vent • refrain",
+      "Jingle Bells • Refrain",
+      "ジングルベル • サビ"
+    ],
+    "Zwalniaj klawisz E przed każdym powtórzeniem. Porównaj dwa zakończenia refrenu.": [
+      "Release E before each repeat. Compare the two endings of the chorus.",
+      "Suelta la tecla mi antes de repetirla. Compara los dos finales del estribillo.",
+      "Relâche le mi avant chaque répétition. Compare les deux fins du refrain.",
+      "Lass die E-Taste vor jeder Wiederholung los. Vergleiche die beiden Schlüsse des Refrains.",
+      "ミを繰り返す前に毎回鍵盤を離します。サビの2つの終わり方を比べましょう。"
+    ],
+    "Rozłóż kwintę na cztery równe uderzenia. Zmień pozycję z C na F w piątym takcie.": [
+      "Alternate the two notes of the fifth over four even beats. Shift from C to F in bar 5.",
+      "Alterna las dos notas de la quinta en cuatro pulsos iguales. Cambia de do a fa en el compás 5.",
+      "Alterne les deux notes de la quinte sur quatre temps égaux. Passe de do à fa à la mesure 5.",
+      "Wechsle die Töne der Quinte über vier gleichmäßige Schläge ab. Gehe in Takt 5 von C zu F.",
+      "5度の2音を4拍にわたって交互に弾きます。5小節目でドからファに移りましょう。"
+    ],
+    "Utrzymaj puls lewej ręki, gdy prawa powtarza E. W ostatnim takcie przytrzymaj C.": [
+      "Keep a steady pulse in your left hand while your right repeats E. Hold C in the last bar.",
+      "Mantén el pulso con la izquierda mientras la derecha repite mi. Sostén do en el último compás.",
+      "Garde la pulsation à gauche pendant que la droite répète le mi. Tiens le do à la dernière mesure.",
+      "Halte den Puls links, während du rechts E wiederholst. Halte im letzten Takt das C.",
+      "右手がミを繰り返す間も左手の拍を保ちます。最後の小節ではドを伸ばしましょう。"
+    ],
+    "Menuet G-dur • część I": [
+      "Minuet in G • part I",
+      "Minueto en sol mayor • parte I",
+      "Menuet en sol majeur • partie I",
+      "Menuett G-Dur • Teil I",
+      "メヌエット ト長調 • 第1部"
+    ],
+    "Licz do trzech. Po pierwszej ćwierćnucie zagraj cztery ósemki. Pamiętaj o F♯ przy kluczu.": [
+      "Count to three. Play four eighth notes after the first quarter note. Remember the F♯ in the key signature.",
+      "Cuenta hasta tres. Tras la primera negra toca cuatro corcheas. Recuerda el fa♯ de la armadura.",
+      "Compte jusqu’à trois. Après la première noire, joue quatre croches. Pense au fa♯ à la clé.",
+      "Zähle bis drei. Spiele nach der ersten Viertel vier Achtel. Denke an das Fis in der Tonartvorzeichnung.",
+      "3拍で数え、最初の四分音符の後に八分音符を4つ弾きます。調号のファ♯に注意しましょう。"
+    ],
+    "Zagraj bas bez ozdobników. W siódmym takcie zejdź od D przez H do G.": [
+      "Play the bass without ornaments. In bar 7 descend from D through B to G.",
+      "Toca el bajo sin adornos. En el compás 7 baja de re a sol pasando por si.",
+      "Joue la basse sans ornements. À la mesure 7, descends de ré à sol en passant par si.",
+      "Spiele den Bass ohne Verzierungen. Gehe in Takt 7 von D über H zu G hinunter.",
+      "低音は装飾なしで弾きます。7小節目はレ、シ、ソと下りましょう。"
+    ],
+    "Zaznacz pierwsze uderzenie każdego taktu. Porównaj zakończenia obu ośmiotaktowych fraz.": [
+      "Accent the first beat of each bar. Compare the endings of the two eight-bar phrases.",
+      "Acentúa el primer tiempo de cada compás. Compara los finales de las dos frases de ocho compases.",
+      "Marque le premier temps de chaque mesure. Compare les fins des deux phrases de huit mesures.",
+      "Betone den ersten Schlag jedes Takts. Vergleiche die Schlüsse der beiden achttaktigen Phrasen.",
+      "各小節の1拍目を強調します。8小節ずつの2つのフレーズの終わりを比べましょう。"
+    ],
+    "Dla Elizy • temat": [
+      "Für Elise • theme",
+      "Para Elisa • tema",
+      "Lettre à Élise • thème",
+      "Für Elise • Thema",
+      "エリーゼのために • 主題"
+    ],
+    "Wejdź po pauzie na E i D♯. Zagraj powrót tego samego motywu pod koniec piątego taktu.": [
+      "After the rest play E and D♯. The same motif returns at the end of bar 5.",
+      "Después del silencio toca mi y re♯. El mismo motivo vuelve al final del compás 5.",
+      "Après le silence, joue mi et ré♯. Le même motif revient à la fin de la mesure 5.",
+      "Setze nach der Pause mit E und Dis ein. Das Motiv kehrt am Ende von Takt 5 zurück.",
+      "休符の後にミとレ♯を弾きます。5小節目の終わりに同じ動機が戻ります。"
+    ],
+    "Poczekaj dwa takty. Zagraj rozłożone akordy a-moll i E-dur, a potem zostaw miejsce na odpowiedź.": [
+      "Wait two bars. Play the broken A minor and E major chords, leaving room for the reply.",
+      "Espera dos compases. Toca los arpegios de la menor y mi mayor dejando espacio para la respuesta.",
+      "Attends deux mesures. Joue les accords brisés de la mineur et de mi majeur en laissant place à la réponse.",
+      "Warte zwei Takte. Spiele die gebrochenen Akkorde a-Moll und E-Dur und lass Platz für die Antwort.",
+      "2小節待ちます。イ短調とホ長調の分散和音を弾き、応答のために間を空けましょう。"
+    ],
+    "W metrum 3/8 licz po sześć szesnastek. Przekazuj ruch z lewej ręki do prawej po trzech nutach basu.": [
+      "Count six sixteenth notes per bar in 3/8. After three bass notes pass the movement to the right hand.",
+      "Cuenta seis semicorcheas por compás de 3/8. Tras las tres notas del bajo pasa el movimiento a la derecha.",
+      "Compte six doubles croches par mesure à 3/8. Après les trois notes de basse, passe le relais à la main droite.",
+      "Zähle im 3/8-Takt sechs Sechzehntel. Nach drei Basstönen übernimmt die rechte Hand.",
+      "8分の3拍子を十六分音符6つで数えます。低音を3音弾いたら右手に引き継ぎましょう。"
+    ],
+    "Preludium C-dur • takty 1–11": [
+      "Prelude in C • bars 1–11",
+      "Preludio en do mayor • compases 1–11",
+      "Prélude en do majeur • mesures 1–11",
+      "Präludium C-Dur • Takte 1–11",
+      "前奏曲 ハ長調 • 第1〜11小節"
+    ],
+    "Po pauzie ósemkowej powtórz trzy dźwięki dwa razy. Przygotuj nowy układ przed kolejnym taktem.": [
+      "After the eighth rest play the three notes twice. Prepare the new shape before the next bar.",
+      "Tras el silencio de corchea toca dos veces las tres notas. Prepara la nueva posición antes del siguiente compás.",
+      "Après le demi-soupir, joue deux fois les trois notes. Prépare la nouvelle position avant la mesure suivante.",
+      "Spiele nach der Achtelpause die drei Töne zweimal. Bereite die neue Lage vor dem nächsten Takt vor.",
+      "八分休符の後に3音を2回弾きます。次の小節の前に新しい指の形を準備しましょう。"
+    ],
+    "Na początku każdej połowy taktu zagraj dwa dźwięki w odstępie szesnastki. Drugi przytrzymaj do pauzy.": [
+      "Start each half of the bar with two sixteenth-note attacks. Hold the second note until the rest.",
+      "Empieza cada mitad del compás con dos ataques de semicorchea. Mantén la segunda nota hasta el silencio.",
+      "Attaque deux notes à une double croche d’intervalle au début de chaque demi-mesure. Tiens la seconde jusqu’au silence.",
+      "Beginne jede Takthälfte mit zwei Tönen im Sechzehntelabstand. Halte den zweiten bis zur Pause.",
+      "小節の前半と後半を十六分音符の間隔で2音ずつ弾き始めます。2音目は休符まで伸ばしましょう。"
+    ],
+    "Graj po osiem szesnastek bez zatrzymania. Dwie należą do lewej ręki, a sześć do prawej.": [
+      "Play eight sixteenth notes without stopping. Play two with your left hand and six with your right.",
+      "Toca ocho semicorcheas sin parar. Toca dos con la izquierda y seis con la derecha.",
+      "Joue huit doubles croches sans t’arrêter. Joue deux notes à gauche et six à droite.",
+      "Spiele acht Sechzehntel ohne Pause. Zwei spielt die linke Hand, sechs die rechte.",
+      "十六分音符を8つ続けて弾きます。最初の2音は左手、残りの6音は右手です。"
+    ],
+    "Utwory": [
+      "Pieces",
+      "Piezas",
+      "Morceaux",
+      "Stücke",
+      "楽曲"
+    ],
+    "Nuty źródłowe": [
+      "Source sheet music",
+      "Partitura de referencia",
+      "Partition de référence",
+      "Notenvorlage",
+      "参考楽譜"
+    ],
+    "Lekcje do utworu {0}": [
+      "Lessons for {0}",
+      "Lecciones de {0}",
+      "Leçons pour {0}",
+      "Lektionen zu {0}",
+      "「{0}」のレッスン"
+    ],
+    "Szukaj po tytule lub kompozytorze": [
+      "Search by title or composer",
+      "Buscar por título o compositor",
+      "Rechercher par titre ou compositeur",
+      "Titel oder Komponist suchen",
+      "曲名または作曲者で検索"
+    ],
+    "Aby zaliczyć ten etap, wybierz „{0}”.": [
+      "To pass this step, select “{0}”.",
+      "Para aprobar esta etapa, elige «{0}».",
+      "Pour valider cette étape, choisis « {0} ».",
+      "Wähle „{0}“, um diesen Schritt abzuschließen.",
+      "このステップをクリアするには「{0}」を選んでください。"
+    ],
+    "Liczba taktów: {0}": [
+      "Total bars: {0}",
+      "Total de compases: {0}",
+      "Nombre de mesures : {0}",
+      "Anzahl der Takte: {0}",
+      "全{0}小節"
+    ],
+    "Gra": [
+      "Play",
+      "Tocar",
+      "Jeu",
+      "Spielen",
+      "演奏"
+    ],
+    "Pętla": [
+      "Loop",
+      "Bucle",
+      "Boucle",
+      "Schleife",
+      "ループ"
+    ],
+    "Widok": [
+      "View",
+      "Vista",
+      "Affichage",
+      "Ansicht",
+      "表示"
+    ],
+    "Pianino MIDI, nuty i tryby gry": [
+      "MIDI piano, sheet music and practice modes",
+      "Piano MIDI, partituras y modos de práctica",
+      "Piano MIDI, partitions et modes de jeu",
+      "MIDI-Piano, Noten und Übungsmodi",
+      "MIDIピアノ、楽譜、練習モード"
+    ],
+    "Utwory, zakładki i ulubione": [
+      "Songs, bookmarks and favorites",
+      "Canciones, marcadores y favoritos",
+      "Morceaux, signets et favoris",
+      "Stücke, Lesezeichen und Favoriten",
+      "曲、ブックマーク、お気に入り"
+    ],
+    "Trafione": [
+      "Correct",
+      "Aciertos",
+      "Réussies",
+      "Richtig",
+      "正解"
+    ],
+    "Błędne": [
+      "Wrong",
+      "Errores",
+      "Erreurs",
+      "Falsch",
+      "ミス"
+    ],
+    "Pominięte": [
+      "Missed",
+      "Omitidas",
+      "Manquées",
+      "Verpasst",
+      "見逃し"
+    ],
+    "Zapis nutowy": [
+      "Music notation",
+      "Notación musical",
+      "Notation musicale",
+      "Notenschrift",
+      "楽譜"
+    ],
+    "Do przećwiczenia": [
+      "To practice",
+      "Por practicar",
+      "À travailler",
+      "Zum Üben",
+      "未練習"
+    ],
+    "Import i kopia zapasowa": [
+      "Import and backup",
+      "Importación y copia de seguridad",
+      "Importation et sauvegarde",
+      "Import und Sicherung",
+      "インポートとバックアップ"
+    ],
+    "Opcje lekcji": [
+      "Lesson options",
+      "Opciones de la lección",
+      "Options des leçons",
+      "Lektionsoptionen",
+      "レッスン設定"
+    ],
+    "Szukaj w ostatnio granych": [
+      "Search recently played",
+      "Buscar en recientes",
+      "Rechercher dans les morceaux récents",
+      "Zuletzt gespielte Titel durchsuchen",
+      "最近演奏した曲を検索"
+    ],
+    "Szukaj w ulubionych": [
+      "Search favorites",
+      "Buscar en favoritos",
+      "Rechercher dans les favoris",
+      "Favoriten durchsuchen",
+      "お気に入りを検索"
+    ],
+    "Tylko ulubione": [
+      "Favorites only",
+      "Solo favoritos",
+      "Favoris seulement",
+      "Nur Favoriten",
+      "お気に入りのみ"
+    ],
+    "W trakcie": [
+      "In progress",
+      "En curso",
+      "En cours",
+      "In Arbeit",
+      "練習中"
+    ],
+    "Zaliczone": [
+      "Completed",
+      "Superada",
+      "Validée",
+      "Bestanden",
+      "合格"
+    ],
+    "Zamknij wyszukiwanie": [
+      "Close search",
+      "Cerrar búsqueda",
+      "Fermer la recherche",
+      "Suche schließen",
+      "検索を閉じる"
+    ],
+    "{0} z {1} lekcji": [
+      "{0} of {1} lessons",
+      "{0} de {1} lecciones",
+      "{0} leçons sur {1}",
+      "{0} von {1} Lektionen",
+      "{1}レッスン中{0}完了"
+    ],
+    "Start": [
+      "Home",
+      "Inicio",
+      "Accueil",
+      "Start",
+      "ホーム"
+    ],
+    "Lekcje": [
+      "Lessons",
+      "Lecciones",
+      "Leçons",
+      "Lektionen",
+      "レッスン"
+    ],
+    "Ustawienia": [
+      "Settings",
+      "Ajustes",
+      "Réglages",
+      "Einstellungen",
+      "設定"
+    ],
+    "Na dobry początek": [
+      "Getting started",
+      "Para empezar",
+      "Pour commencer",
+      "Zum Einstieg",
+      "はじめの一歩"
+    ],
+    "Twoje lekcje": [
+      "Your lessons",
+      "Tus lecciones",
+      "Tes leçons",
+      "Deine Lektionen",
+      "マイレッスン"
+    ],
+    "Włącz jasne tło": [
+      "Use a light background",
+      "Activar el fondo claro",
+      "Activer le fond clair",
+      "Hellen Hintergrund aktivieren",
+      "明るい背景に切り替える"
+    ],
+    "Włącz tryb nocny": [
+      "Turn on night mode",
+      "Activar modo nocturno",
+      "Activer le mode nuit",
+      "Nachtmodus aktivieren",
+      "夜間モードに切り替える"
+    ],
+    "takty {0}–{1} • takt {2}": [
+      "bars {0}–{1} • bar {2}",
+      "compases {0}–{1} • compás {2}",
+      "mesures {0}–{1} • mesure {2}",
+      "Takte {0}–{1} • Takt {2}",
+      "{0}～{1}小節 • 第{2}小節"
+    ],
+    "takt {0}": [
+      "bar {0}",
+      "compás {0}",
+      "mesure {0}",
+      "Takt {0}",
+      "第{0}小節"
+    ],
+    "Połączenie przerwane. Podłącz pianino i naciśnij Graj.": [
+      "Connection lost. Connect your piano and press Play.",
+      "Conexión perdida. Conecta el piano y pulsa Tocar.",
+      "Connexion interrompue. Branchez le piano et appuyez sur Jouer.",
+      "Verbindung unterbrochen. Klavier anschließen und Spielen drücken.",
+      "接続が切れました。ピアノを接続して「演奏」を押してください。"
+    ],
+    "Pauza": [
+      "Pause",
+      "Pausa",
+      "Pause",
+      "Pause",
+      "一時停止"
+    ],
+    "Graj": [
+      "Play",
+      "Tocar",
+      "Jouer",
+      "Spielen",
+      "演奏"
+    ],
+    "Wstrzymaj grę": [
+      "Pause playback",
+      "Pausar la reproducción",
+      "Mettre en pause",
+      "Wiedergabe pausieren",
+      "演奏を一時停止"
+    ],
+    "Rozpocznij grę": [
+      "Start playback",
+      "Iniciar la reproducción",
+      "Lancer la lecture",
+      "Wiedergabe starten",
+      "演奏を開始"
+    ],
+    "Nie udało się odtworzyć akompaniamentu na tym urządzeniu.": [
+      "Could not play accompaniment on this device.",
+      "No se pudo reproducir el acompañamiento en este dispositivo.",
+      "Impossible de jouer l'accompagnement sur cet appareil.",
+      "Begleitung konnte auf diesem Gerät nicht abgespielt werden.",
+      "この端末で伴奏を再生できませんでした。"
+    ],
+    "Brak nut": [
+      "No notes",
+      "Sin notas",
+      "Aucune note",
+      "Keine Noten",
+      "音符がありません"
+    ],
+    "Ten utwór nie zawiera nut dla wybranej ręki.": [
+      "This piece has no notes for the selected hand.",
+      "Esta pieza no tiene notas para la mano seleccionada.",
+      "Ce morceau ne contient aucune note pour la main choisie.",
+      "Dieses Stück enthält keine Noten für die gewählte Hand.",
+      "この曲には選択した手の音符がありません。"
+    ],
+    "Takty {0}–{1} • powtórzenie {2}   |   ": [
+      "Bars {0}–{1} • repeat {2}    ·    ",
+      "Compases {0}–{1} • repetición {2}    ·    ",
+      "Mesures {0}–{1} • répétition {2}    ·    ",
+      "Takte {0}–{1} • Wiederholung {2}    ·    ",
+      "{0}～{1}小節 • {2}回目    ·    "
+    ],
+    "Pauza w nutach…": [
+      "Rest…",
+      "Silencio…",
+      "Silence…",
+      "Pause in den Noten…",
+      "休符…"
+    ],
+    "Zagraj: ": [
+      "Play: ",
+      "Toca: ",
+      "Jouez : ",
+      "Spiele: ",
+      "演奏："
+    ],
+    "Czytaj nuty z pięciolinii": [
+      "Read the sheet music",
+      "Lee la partitura",
+      "Lisez la partition",
+      "Lies die Noten",
+      "楽譜を読んでください"
+    ],
+    "Przytrzymaj ostatnie nuty…": [
+      "Hold the final notes…",
+      "Mantén las últimas notas…",
+      "Tenez les dernières notes…",
+      "Letzte Noten halten…",
+      "最後の音を保持…"
+    ],
+    "Ćwiczenie zakończone ✓": [
+      "Practice complete ✓",
+      "Ejercicio completado ✓",
+      "Exercice terminé ✓",
+      "Übung abgeschlossen ✓",
+      "練習完了 ✓"
+    ],
+    "Przygotuj się… {0}": [
+      "Get ready… {0}",
+      "Prepárate… {0}",
+      "Préparez-vous… {0}",
+      "Bereit machen… {0}",
+      "準備… {0}"
+    ],
+    "Ładowanie brzmienia fortepianu…": [
+      "Loading piano sounds…",
+      "Cargando sonidos de piano…",
+      "Chargement des sons de piano…",
+      "Klavierklänge werden geladen…",
+      "ピアノ音源を読み込み中…"
+    ],
+    "Trzymaj {0}: {1:0.00} s": [
+      "Hold {0}: {1:0.00} s",
+      "Mantén {0}: {1:0.00} s",
+      "Tenez {0} : {1:0.00} s",
+      "Halte {0}: {1:0.00} s",
+      "{0}を保持：{1:0.00} 秒"
+    ],
+    "{0} ✓ możesz puścić": [
+      "{0} ✓ release",
+      "{0} ✓ suelta",
+      "{0} ✓ relâchez",
+      "{0} ✓ loslassen",
+      "{0} ✓ 離してOK"
+    ],
+    "\n{0}: puszczony za wcześnie o {1:0.00} s": [
+      "\n{0}: released {1:0.00} s early",
+      "\n{0}: soltada {1:0.00} s antes",
+      "\n{0} : relâchée {1:0.00} s trop tôt",
+      "\n{0}: {1:0.00} s zu früh losgelassen",
+      "\n{0}：{1:0.00} 秒早く離しました"
+    ],
+    "Trafione {0}/{1}    Błędne {2}    Pominięte {3}": [
+      "Correct {0}/{1}    Wrong {2}    Missed {3}",
+      "Aciertos {0}/{1}    Errores {2}    Omisiones {3}",
+      "Justes {0}/{1}    Fausses {2}    Manquées {3}",
+      "Richtig {0}/{1}    Falsch {2}    Verpasst {3}",
+      "正解 {0}/{1}    誤り {2}    未演奏 {3}"
+    ],
+    "\nOstatnie trafienie: {0:+0;-0;0} ms (− za wcześnie, + za późno)": [
+      "\nLast hit: {0:+0;-0;0} ms (− early, + late)",
+      "\nÚltima nota: {0:+0;-0;0} ms (− pronto, + tarde)",
+      "\nDernière note : {0:+0;-0;0} ms (− avance, + retard)",
+      "\nLetzte Note: {0:+0;-0;0} ms (− zu früh, + zu spät)",
+      "\n直前の打鍵：{0:+0;-0;0} ms（− 早い、+ 遅い）"
+    ],
+    "Biblioteka": [
+      "Library",
+      "Biblioteca",
+      "Bibliothèque",
+      "Bibliothek",
+      "ライブラリ"
+    ],
+    "Utwór jest dostępny do ćwiczenia, ale nie udało się go zapisać.": [
+      "You can practice the piece, but it could not be saved.",
+      "Puedes practicar la pieza, pero no se pudo guardar.",
+      "Vous pouvez travailler le morceau, mais son enregistrement a échoué.",
+      "Das Stück kann geübt, aber nicht gespeichert werden.",
+      "曲は練習できますが、保存できませんでした。"
+    ],
+    "Informacje o imporcie": [
+      "Import information",
+      "Información de importación",
+      "Informations d'importation",
+      "Importinformationen",
+      "インポート情報"
+    ],
+    "Nie udało się odczytać biblioteki. Możesz ponownie importować pliki.": [
+      "Could not read the library. You can import the files again.",
+      "No se pudo leer la biblioteca. Puedes volver a importar los archivos.",
+      "Impossible de lire la bibliothèque. Vous pouvez réimporter les fichiers.",
+      "Bibliothek konnte nicht gelesen werden. Dateien können erneut importiert werden.",
+      "ライブラリを読み込めませんでした。ファイルを再インポートできます。"
+    ],
+    "Nie udało się zapisać aktualizacji biblioteki.": [
+      "Could not save the library update.",
+      "No se pudo guardar la actualización de la biblioteca.",
+      "Impossible d'enregistrer la mise à jour de la bibliothèque.",
+      "Bibliotheksaktualisierung konnte nicht gespeichert werden.",
+      "ライブラリの更新を保存できませんでした。"
+    ],
+    "Usunąć utwór?": [
+      "Delete piece?",
+      "¿Eliminar pieza?",
+      "Supprimer le morceau ?",
+      "Stück löschen?",
+      "曲を削除しますか？"
+    ],
+    "Usunąć „{0}” wraz z nutami i zapisanym podziałem rąk z biblioteki? Plik źródłowy w telefonie pozostanie bez zmian.": [
+      "Delete “{0}” with its notes and saved hand assignments from the library? The original file on your phone will be kept.",
+      "¿Eliminar «{0}» con sus notas y asignaciones de manos de la biblioteca? El archivo original del teléfono se conservará.",
+      "Supprimer « {0} » avec ses notes et ses affectations de mains de la bibliothèque ? Le fichier original sur le téléphone sera conservé.",
+      "„{0}“ mit Noten und Handzuordnung aus der Bibliothek löschen? Die Originaldatei auf dem Telefon bleibt erhalten.",
+      "「{0}」を音符や保存済みの手の割り当てと一緒にライブラリから削除しますか？端末の元ファイルは残ります。"
+    ],
+    "Anuluj": [
+      "Cancel",
+      "Cancelar",
+      "Annuler",
+      "Abbrechen",
+      "キャンセル"
+    ],
+    "Usuń": [
+      "Delete",
+      "Eliminar",
+      "Supprimer",
+      "Löschen",
+      "削除"
+    ],
+    "Nie udało się zapamiętać usunięcia utworu wbudowanego.": [
+      "Could not save removal of the built-in piece.",
+      "No se pudo guardar la eliminación de la pieza incluida.",
+      "Impossible d'enregistrer la suppression du morceau intégré.",
+      "Entfernen des integrierten Stücks konnte nicht gespeichert werden.",
+      "内蔵曲の削除を保存できませんでした。"
+    ],
+    "Nie udało się zapisać usunięcia. Utwór pozostaje w bibliotece. Spróbuj ponownie.": [
+      "Could not save the deletion. The piece remains in your library. Try again.",
+      "No se pudo guardar la eliminación. La pieza sigue en la biblioteca. Inténtalo de nuevo.",
+      "Impossible d'enregistrer la suppression. Le morceau reste dans la bibliothèque. Réessayez.",
+      "Löschen konnte nicht gespeichert werden. Das Stück bleibt in der Bibliothek. Erneut versuchen.",
+      "削除を保存できませんでした。曲はライブラリに残っています。再試行してください。"
+    ],
+    "Nie można otworzyć pliku.": [
+      "Could not open the file.",
+      "No se pudo abrir el archivo.",
+      "Impossible d'ouvrir le fichier.",
+      "Datei konnte nicht geöffnet werden.",
+      "ファイルを開けませんでした。"
+    ],
+    "Maksymalny rozmiar pliku to 8 MB.": [
+      "Maximum file size is 8 MB.",
+      "El tamaño máximo del archivo es de 8 MB.",
+      "Taille maximale du fichier : 8 Mo.",
+      "Maximale Dateigröße: 8 MB.",
+      "最大ファイルサイズは8 MBです。"
+    ],
+    "Nie udało się importować": [
+      "Import failed",
+      "Error de importación",
+      "Échec de l'importation",
+      "Import fehlgeschlagen",
+      "インポート失敗"
+    ],
+    "Tytuł utworu": [
+      "Piece title",
+      "Título de la pieza",
+      "Titre du morceau",
+      "Titel des Stücks",
+      "曲名"
+    ],
+    "Mój utwór": [
+      "My piece",
+      "Mi pieza",
+      "Mon morceau",
+      "Mein Stück",
+      "マイ曲"
+    ],
+    "Wklej zapis: t y u [qet]…": [
+      "Paste notes: t y u [qet]…",
+      "Pega las notas: t y u [qet]…",
+      "Collez les notes : t y u [qet]…",
+      "Noten einfügen: t y u [qet]…",
+      "音符を貼り付け：t y u [qet]…"
+    ],
+    "Wklej sam zapis z PlayPianoSheets. [abc] = akord, {abc} = szybka sekwencja, - = pauza. Rytm przybliżony.": [
+      "Paste only the PlayPianoSheets notation. [abc] = chord, {abc} = fast sequence, - = rest. Rhythm is approximate.",
+      "Pega solo la notación de PlayPianoSheets. [abc] = acorde, {abc} = secuencia rápida, - = silencio. El ritmo es aproximado.",
+      "Collez uniquement la notation PlayPianoSheets. [abc] = accord, {abc} = séquence rapide, - = silence. Rythme approximatif.",
+      "Nur die PlayPianoSheets-Notation einfügen. [abc] = Akkord, {abc} = schnelle Folge, - = Pause. Rhythmus ungefähr.",
+      "PlayPianoSheetsの記譜だけを貼り付けてください。[abc]＝和音、{abc}＝速い連続音、-＝休符。リズムは目安です。"
+    ],
+    "Import Virtual Piano": [
+      "Import Virtual Piano",
+      "Importar Virtual Piano",
+      "Importer Virtual Piano",
+      "Virtual Piano importieren",
+      "Virtual Pianoをインポート"
+    ],
+    "Importuj": [
+      "Import",
+      "Importar",
+      "Importer",
+      "Importieren",
+      "インポート"
+    ],
+    "Otwórz stronę": [
+      "Open website",
+      "Abrir sitio web",
+      "Ouvrir le site",
+      "Website öffnen",
+      "ウェブサイトを開く"
+    ],
+    "Jak ćwiczyć": [
+      "How to practice",
+      "Cómo practicar",
+      "Comment s'entraîner",
+      "So übst du",
+      "練習方法"
+    ],
+    "1. Podłącz pianino USB MIDI do telefonu przez adapter OTG. Aplikacja wykrywa je automatycznie.\n\n2. Importuj MusicXML / MXL / MIDI / TXT albo wklej zapis PlayPianoSheets. Biblioteka działa offline. Klawiatura mieści wszystkie oktawy potrzebne w utworze.\n\n3. Wybierz rękę, tempo i tryb. Czekaj: właściwe klawisze, akord jednocześnie. Bez czekania: nuty płyną w tempie. Rytm: metronom i ocena czasu ±180 ms. W ustawieniach wybierz czas odliczania od 0 do 10 sekund. Przy 0 gra rusza od razu. Naciśnięcie klawisza na ekranie lub pianinie MIDI pomija odliczanie.\n\nCzas przy nazwie nuty określa, ile ją trzymać. Pasek przesuwa się po klawiszu do końca tego czasu. Zbyt wczesne puszczenie wyświetla komunikat, ale nie zmienia punktacji trafień. W zapisie Virtual Piano czasy są przybliżone. Pedał nie jest oceniany. PDF/zdjęcia wymagają konwersji OMR do MusicXML. Bluetooth MIDI nie jest parowany z aplikacji.": [
+      "1. Connect your USB MIDI piano using an OTG adapter. The app detects it automatically.\n\n2. Import MusicXML / MXL / MIDI / TXT or paste PlayPianoSheets notation. The library works offline. The keyboard fits the octaves used in the piece.\n\n3. Choose a hand, tempo and mode. Wait: play the right keys together for chords. Flow: notes move at the selected tempo. Rhythm: metronome and timing within ±180 ms. Set the countdown to 0–10 seconds in Settings. Choose 0 to start immediately. Press a key on the screen or your MIDI piano to skip the countdown.\n\nThe time beside a note tells you how long to hold it. Releasing early shows feedback without changing the hit score. Virtual Piano durations are approximate. Pedal use is not scored. Convert PDFs/photos to MusicXML with OMR. Pair Bluetooth MIDI outside the app.",
+      "1. Conecta el piano USB MIDI con un adaptador OTG. La aplicación lo detecta automáticamente.\n\n2. Importa MusicXML, MXL, MIDI o TXT, o pega la notación de PlayPianoSheets. La biblioteca funciona sin conexión y el teclado abarca las octavas necesarias.\n\n3. Elige mano, tempo y modo. Esperar: toca las teclas correctas a la vez en los acordes. Fluido: las notas avanzan al tempo elegido. Ritmo: metrónomo, margen de ±180 ms. En Ajustes, elige una cuenta atrás de 0 a 10 segundos. Elige 0 para empezar de inmediato. Pulsa una tecla en pantalla o en tu piano MIDI para saltarte la cuenta atrás.\n\nLa duración indica cuánto mantener la nota. Soltar antes genera un aviso sin cambiar los aciertos. Las duraciones de Virtual Piano son aproximadas. El pedal no se evalúa. Convierte PDF y fotos a MusicXML mediante OMR. Empareja MIDI Bluetooth fuera de la aplicación.",
+      "1. Branchez le piano USB MIDI avec un adaptateur OTG. L'application le détecte automatiquement.\n\n2. Importez MusicXML, MXL, MIDI ou TXT, ou collez la notation PlayPianoSheets. La bibliothèque fonctionne hors ligne. Le clavier couvre les octaves du morceau.\n\n3. Choisissez la main, le tempo et le mode. Attente : jouez les bonnes touches ensemble pour les accords. Continu : les notes avancent au tempo choisi. Rythme : métronome, tolérance de ±180 ms. Dans les paramètres, réglez le compte à rebours de 0 à 10 secondes. Choisissez 0 pour commencer immédiatement. Appuyez sur une touche à l’écran ou sur votre piano MIDI pour passer le compte à rebours.\n\nLa durée indique combien de temps tenir la note. Un relâchement précoce donne un retour sans modifier les points. Les durées Virtual Piano sont approximatives. La pédale n'est pas évaluée. Convertissez PDF et photos en MusicXML par OMR. Associez le MIDI Bluetooth hors de l'application.",
+      "1. USB-MIDI-Klavier per OTG-Adapter anschließen. Die App erkennt es automatisch.\n\n2. MusicXML, MXL, MIDI oder TXT importieren oder PlayPianoSheets-Notation einfügen. Die Bibliothek funktioniert offline. Die Tastatur umfasst alle benötigten Oktaven.\n\n3. Hand, Tempo und Modus wählen. Warten: richtige Tasten, beim Akkord gleichzeitig. Fluss: Noten laufen im Tempo. Rhythmus: Metronom, Zeitwertung ±180 ms. In den Einstellungen kannst du den Countdown auf 0 bis 10 Sekunden einstellen. Bei 0 startet das Stück sofort. Drücke eine Taste auf dem Bildschirm oder am MIDI-Klavier, um den Countdown zu überspringen.\n\nDie Dauer zeigt, wie lange eine Note gehalten wird. Zu frühes Loslassen gibt einen Hinweis ohne Änderung der Trefferwertung. Virtual-Piano-Dauern sind ungefähr. Pedal wird nicht bewertet. PDF/Fotos per OMR in MusicXML umwandeln. Bluetooth-MIDI außerhalb der App koppeln.",
+      "1. OTGアダプターでUSB MIDIピアノを接続します。アプリが自動検出します。\n\n2. MusicXML / MXL / MIDI / TXTをインポートするか、PlayPianoSheetsの記譜を貼り付けます。ライブラリはオフラインで使えます。鍵盤は曲に必要なオクターブを表示します。\n\n3. 手、テンポ、モードを選びます。待機：正しい鍵盤を弾き、和音は同時に。連続：設定テンポで音符が進みます。リズム：メトロノームと±180 msの判定。設定でカウントダウンを0〜10秒に調整できます。0秒にするとすぐに演奏が始まります。画面またはMIDIピアノの鍵盤を押すと、カウントダウンをスキップできます。\n\n音符の横の時間は保持時間です。早く離すと通知が出ますが得点は変わりません。Virtual Pianoの長さは目安です。ペダルは採点対象外です。PDF・写真はOMRでMusicXMLに変換してください。Bluetooth MIDIのペアリングはアプリ外で行います。"
+    ],
+    "Podział lewej i prawej ręki": [
+      "Left and right hand assignment",
+      "Asignación de mano izquierda y derecha",
+      "Affectation main gauche et main droite",
+      "Zuordnung der linken und rechten Hand",
+      "左右の手の割り当て"
+    ],
+    "Przypisz całą partię albo tylko wybrany fragment i zakres klawiszy. Przy krzyżowaniu rąk popraw konkretny fragment zamiast przesuwać jeden próg dla całego utworu.": [
+      "Assign a whole part or just a section and key range. For crossed hands, correct the specific section instead of moving a single pitch threshold for the piece.",
+      "Asigna una parte completa o un fragmento y rango de teclas. Si las manos se cruzan, corrige el fragmento concreto.",
+      "Affectez une partie entière ou un passage et une plage de touches. En cas de croisement des mains, corrigez le passage concerné.",
+      "Ganze Stimme oder Abschnitt und Tastenbereich zuordnen. Bei überkreuzten Händen den einzelnen Abschnitt korrigieren.",
+      "パート全体または指定区間と鍵盤範囲を割り当てます。手が交差する場合は該当区間を修正します。"
+    ],
+    "Partia / ścieżka": [
+      "Part / track",
+      "Parte / pista",
+      "Partie / piste",
+      "Stimme / Spur",
+      "パート / トラック"
+    ],
+    "Wszystkie partie": [
+      "All parts",
+      "Todas las partes",
+      "Toutes les parties",
+      "Alle Stimmen",
+      "すべてのパート"
+    ],
+    "Przypisz do ręki": [
+      "Assign to hand",
+      "Asignar a mano",
+      "Affecter à la main",
+      "Hand zuordnen",
+      "手に割り当て"
+    ],
+    "Lewa": [
+      "Left",
+      "Izquierda",
+      "Gauche",
+      "Links",
+      "左手"
+    ],
+    "Prawa": [
+      "Right",
+      "Derecha",
+      "Droite",
+      "Rechts",
+      "右手"
+    ],
+    "Zakres czasu w sekundach przy {0} BPM (od włącznie, do wyłącznie)": [
+      "Time range in seconds at {0} BPM (start included, end excluded)",
+      "Intervalo en segundos a {0} BPM (inicio incluido, fin excluido)",
+      "Intervalle en secondes à {0} BPM (début inclus, fin exclue)",
+      "Zeitbereich in Sekunden bei {0} BPM (Beginn inkl., Ende exkl.)",
+      "{0} BPMでの秒単位の範囲（開始を含み、終了を含まない）"
+    ],
+    "Od sekundy": [
+      "From second",
+      "Desde segundo",
+      "Seconde de début",
+      "Ab Sekunde",
+      "開始秒"
+    ],
+    "Do sekundy": [
+      "To second",
+      "Hasta segundo",
+      "Seconde de fin",
+      "Bis Sekunde",
+      "終了秒"
+    ],
+    "Zakres klawiszy MIDI: 60 = C4. 0–127 obejmuje wszystkie dźwięki.": [
+      "MIDI key range: 60 = C4. 0–127 covers all notes.",
+      "Rango MIDI: 60 = C4. 0–127 abarca todas las notas.",
+      "Plage MIDI : 60 = C4. 0–127 couvre toutes les notes.",
+      "MIDI-Tastenbereich: 60 = C4. 0–127 umfasst alle Noten.",
+      "MIDI鍵盤範囲：60＝C4。0～127が全音域です。"
+    ],
+    "Najniższy klawisz": [
+      "Lowest key",
+      "Tecla más grave",
+      "Touche la plus basse",
+      "Tiefste Taste",
+      "最低音"
+    ],
+    "Najwyższy klawisz": [
+      "Highest key",
+      "Tecla más aguda",
+      "Touche la plus haute",
+      "Höchste Taste",
+      "最高音"
+    ],
+    "Zapisz podział": [
+      "Save assignment",
+      "Guardar asignación",
+      "Enregistrer l'affectation",
+      "Zuordnung speichern",
+      "割り当てを保存"
+    ],
+    "Numery klawiszy muszą być liczbami całkowitymi 0–127.": [
+      "Key numbers must be integers from 0 to 127.",
+      "Los números de tecla deben ser enteros de 0 a 127.",
+      "Les numéros de touches doivent être des entiers de 0 à 127.",
+      "Tastennummern müssen Ganzzahlen von 0 bis 127 sein.",
+      "鍵盤番号は0～127の整数で入力してください。"
+    ],
+    "Podaj prawidłowy czas w sekundach.": [
+      "Enter a valid time in seconds.",
+      "Introduce un tiempo válido en segundos.",
+      "Saisissez un temps valide en secondes.",
+      "Gültige Zeit in Sekunden eingeben.",
+      "有効な秒数を入力してください。"
+    ],
+    "‹   Menu główne": [
+      "‹   Home",
+      "‹   Inicio",
+      "‹   Accueil",
+      "‹   Hauptmenü",
+      "‹   ホーム"
+    ],
+    "Lekcje gry": [
+      "Piano lessons",
+      "Lecciones de piano",
+      "Cours de piano",
+      "Klavierlektionen",
+      "ピアノレッスン"
+    ],
+    "Wszystkie": [
+      "All",
+      "Todo",
+      "Tout",
+      "Alle",
+      "すべて"
+    ],
+    "Czytanie nut": [
+      "Sight-reading",
+      "Lectura musical",
+      "Lecture de notes",
+      "Notenlesen",
+      "読譜"
+    ],
+    "Akordy": [
+      "Chords",
+      "Acordes",
+      "Accords",
+      "Akkorde",
+      "和音"
+    ],
+    "Ręka do ćwiczenia": [
+      "Practice hand",
+      "Mano para practicar",
+      "Main à travailler",
+      "Übungshand",
+      "練習する手"
+    ],
+    "Zalecana": [
+      "Recommended",
+      "Recomendada",
+      "Conseillée",
+      "Empfohlen",
+      "推奨"
+    ],
+    "Obie": [
+      "Both",
+      "Ambas",
+      "Les deux",
+      "Beide",
+      "両手"
+    ],
+    "Zaliczenie: co najmniej 90% za pełny przebieg bez przewijania i pętli. Lekcje rytmu zaliczamy w trybie Rytm. Wynik ocenia poprawność naciśnięć; długość, technika i użyty palec nie są oceniane. Postęp jest lokalny, osobny dla ręki i trybu.": [
+      "Pass with at least 90% on a full run without seeking or looping. Rhythm lessons require Rhythm mode. The score measures correct key presses. Duration, technique and fingering are not scored. Progress is stored locally for each hand and mode.",
+      "Aprueba con al menos un 90% en una ejecución completa sin saltos ni bucles. Las lecciones de ritmo requieren el modo Ritmo. Se evalúan las pulsaciones correctas, no la duración, técnica ni digitación. El progreso se guarda localmente por mano y modo.",
+      "Réussissez avec au moins 90 % sur un passage complet sans déplacement ni boucle. Les leçons de rythme exigent le mode Rythme. Le score évalue les bonnes touches, sans tenir compte de la durée, de la technique ou du doigté. Progression locale par main et mode.",
+      "Bestanden ab 90 % bei einem vollständigen Durchlauf ohne Spulen oder Schleife. Rhythmuslektionen erfordern den Rhythmusmodus. Gewertet werden richtige Tastenanschläge, ohne Dauer, Technik oder Fingersatz zu bewerten. Fortschritt lokal pro Hand und Modus.",
+      "シークやループなしで最後まで練習し、90%以上で合格です。リズムレッスンはリズムモードが必要です。正しい打鍵を採点し、保持時間・技術・指使いは採点しません。進捗は手とモードごとに端末へ保存します。"
+    ],
+    "Zaliczone lekcje: {0} / {1}": [
+      "Lessons passed: {0} / {1}",
+      "Lecciones superadas: {0} / {1}",
+      "Leçons réussies : {0} / {1}",
+      "Bestandene Lektionen: {0} / {1}",
+      "合格レッスン：{0} / {1}"
+    ],
+    "takt {0} • {1} BPM": [
+      "bar {0} • {1} BPM",
+      "compás {0} • {1} BPM",
+      "mesure {0} • {1} BPM",
+      "Takt {0} • {1} BPM",
+      "第{0}小節 • {1} BPM"
+    ],
+    "Kontynuuj: {0}\n{1}": [
+      "Continue: {0}\n{1}",
+      "Continuar: {0}\n{1}",
+      "Continuer : {0}\n{1}",
+      "Fortsetzen: {0}\n{1}",
+      "続きから：{0}\n{1}"
+    ],
+    "Jeszcze nie ćwiczono": [
+      "Not practiced yet",
+      "Sin practicar",
+      "Pas encore travaillé",
+      "Noch nicht geübt",
+      "未練習"
+    ],
+    "Najlepiej {0}% • {1} • {2} • {3} BPM": [
+      "Best {0}% • {1} • {2} • {3} BPM",
+      "Mejor {0}% • {1} • {2} • {3} BPM",
+      "Meilleur {0} % • {1} • {2} • {3} BPM",
+      "Bestwert {0} % • {1} • {2} • {3} BPM",
+      "最高 {0}% • {1} • {2} • {3} BPM"
+    ],
+    "Od początku": [
+      "From start",
+      "Desde el inicio",
+      "Recommencer",
+      "Von Anfang",
+      "最初から"
+    ],
+    "Ćwicz": [
+      "Practice",
+      "Practicar",
+      "S'entraîner",
+      "Üben",
+      "練習"
+    ],
+    "Wróć": [
+      "Back",
+      "Volver",
+      "Retour",
+      "Zurück",
+      "戻る"
+    ],
+    "Kontynuuj": [
+      "Continue",
+      "Continuar",
+      "Continuer",
+      "Fortsetzen",
+      "続きから"
+    ],
+    "lewa ręka": [
+      "left hand",
+      "mano izquierda",
+      "main gauche",
+      "linke Hand",
+      "左手"
+    ],
+    "prawa ręka": [
+      "right hand",
+      "mano derecha",
+      "main droite",
+      "rechte Hand",
+      "右手"
+    ],
+    "obie ręce": [
+      "both hands",
+      "ambas manos",
+      "deux mains",
+      "beide Hände",
+      "両手"
+    ],
+    "Czekaj": [
+      "Wait",
+      "Esperar",
+      "Attente",
+      "Warten",
+      "待機"
+    ],
+    "Rytm": [
+      "Rhythm",
+      "Ritmo",
+      "Rythme",
+      "Rhythmus",
+      "リズム"
+    ],
+    "Bez czekania": [
+      "Flow",
+      "Fluido",
+      "Continu",
+      "Fluss",
+      "連続"
+    ],
+    "\nĆwiczony fragment. Zagraj lekcję od początku bez przewijania, aby zapisać wynik.": [
+      "\nPartial practice. Play the lesson from the start without seeking to save a result.",
+      "\nPráctica parcial. Toca la lección desde el inicio sin saltos para guardar el resultado.",
+      "\nEntraînement partiel. Jouez la leçon depuis le début sans déplacement pour enregistrer le résultat.",
+      "\nTeilübung. Lektion von Anfang an ohne Spulen spielen, um das Ergebnis zu speichern.",
+      "\n部分練習です。結果を保存するには最初からシークせずに演奏してください。"
+    ],
+    "\nWynik: {0}% • {1} • {2}\n": [
+      "\nScore: {0}% • {1} • {2}\n",
+      "\nResultado: {0}% • {1} • {2}\n",
+      "\nRésultat : {0} % • {1} • {2}\n",
+      "\nErgebnis: {0} % • {1} • {2}\n",
+      "\n結果：{0}% • {1} • {2}\n"
+    ],
+    "Lekcja zaliczona ✓": [
+      "Lesson passed ✓",
+      "Lección superada ✓",
+      "Leçon réussie ✓",
+      "Lektion bestanden ✓",
+      "レッスン合格 ✓"
+    ],
+    "Do zaliczenia wybierz tryb Rytm.": [
+      "Select Rhythm mode to pass.",
+      "Selecciona el modo Ritmo para aprobar.",
+      "Choisissez le mode Rythme pour réussir.",
+      "Zum Bestehen Rhythmusmodus wählen.",
+      "合格するにはリズムモードを選んでください。"
+    ],
+    "Spróbuj ponownie — cel to co najmniej 90%.": [
+      "Try again — aim for at least 90%.",
+      "Inténtalo de nuevo: objetivo mínimo del 90%.",
+      "Réessayez — objectif de 90 % minimum.",
+      "Erneut versuchen – Ziel mindestens 90 %.",
+      "もう一度挑戦しましょう。目標は90%以上です。"
+    ],
+    "Przejdź do gry": [
+      "Start playing",
+      "Empezar a tocar",
+      "Commencer à jouer",
+      "Zum Spielen",
+      "演奏を始める"
+    ],
+    "Otwórz: {0}": [
+      "Open: {0}",
+      "Abrir: {0}",
+      "Ouvrir : {0}",
+      "Öffnen: {0}",
+      "開く：{0}"
+    ],
+    "Zagraj ponownie": [
+      "Play again",
+      "Volver a tocar",
+      "Rejouer",
+      "Erneut spielen",
+      "もう一度演奏"
+    ],
+    "Szukaj po tytule": [
+      "Search by title",
+      "Buscar por título",
+      "Rechercher par titre",
+      "Nach Titel suchen",
+      "曲名で検索"
+    ],
+    "Ulubione": [
+      "Favorites",
+      "Favoritos",
+      "Favoris",
+      "Favoriten",
+      "お気に入り"
+    ],
+    "Ostatnio grane": [
+      "Recently played",
+      "Reproducidos recientemente",
+      "Joués récemment",
+      "Zuletzt gespielt",
+      "最近演奏した曲"
+    ],
+    "Brak utworów pasujących do wyszukiwania.": [
+      "No songs match your search.",
+      "No hay piezas que coincidan con la búsqueda.",
+      "Aucun morceau ne correspond à la recherche.",
+      "Keine passenden Stücke gefunden.",
+      "検索に一致する曲がありません。"
+    ],
+    "Użyj gwiazdki przy utworze, aby dodać go do ulubionych.": [
+      "Use the star beside a piece to add it to favorites.",
+      "Usa la estrella junto a una pieza para añadirla a favoritos.",
+      "Utilisez l'étoile à côté d'un morceau pour l'ajouter aux favoris.",
+      "Mit dem Stern neben einem Stück zu Favoriten hinzufügen.",
+      "曲の横の星を押してお気に入りに追加します。"
+    ],
+    "Ostatnio grane utwory pojawią się tutaj po rozpoczęciu gry.": [
+      "Recently played pieces will appear here after you start playing.",
+      "Las piezas recientes aparecerán aquí cuando empieces a tocarlas.",
+      "Les morceaux récemment joués apparaîtront ici après le début de la lecture.",
+      "Zuletzt gespielte Stücke erscheinen hier nach dem Spielstart.",
+      "演奏を開始すると最近の曲がここに表示されます。"
+    ],
+    "Ćwiczenie na dobry początek": [
+      "A good first exercise",
+      "Ejercicio para empezar",
+      "Exercice pour débuter",
+      "Einstiegsübung",
+      "はじめての練習"
+    ],
+    "{0} nut • {1} BPM": [
+      "{0} notes • {1} BPM",
+      "{0} notas • {1} BPM",
+      "{0} notes • {1} BPM",
+      "{0} Noten • {1} BPM",
+      "{0}音符 • {1} BPM"
+    ],
+    "Usuń {0} z ulubionych": [
+      "Remove {0} from favorites",
+      "Quitar {0} de favoritos",
+      "Retirer {0} des favoris",
+      "{0} aus Favoriten entfernen",
+      "{0}をお気に入りから削除"
+    ],
+    "Dodaj {0} do ulubionych": [
+      "Add {0} to favorites",
+      "Añadir {0} a favoritos",
+      "Ajouter {0} aux favoris",
+      "{0} zu Favoriten hinzufügen",
+      "{0}をお気に入りに追加"
+    ],
+    "Usuń utwór {0} z biblioteki": [
+      "Delete {0} from library",
+      "Eliminar {0} de la biblioteca",
+      "Supprimer {0} de la bibliothèque",
+      "{0} aus Bibliothek löschen",
+      "{0}をライブラリから削除"
+    ],
+    "PianoApp-kopia-{0:yyyy-MM-dd}.json": [
+      "PianoApp-backup-{0:yyyy-MM-dd}.json",
+      "PianoApp-copia-{0:yyyy-MM-dd}.json",
+      "PianoApp-sauvegarde-{0:yyyy-MM-dd}.json",
+      "PianoApp-Sicherung-{0:yyyy-MM-dd}.json",
+      "PianoApp-backup-{0:yyyy-MM-dd}.json"
+    ],
+    "Zapisano kopię biblioteki.": [
+      "Library backup saved.",
+      "Copia de la biblioteca guardada.",
+      "Sauvegarde de la bibliothèque enregistrée.",
+      "Bibliothekssicherung gespeichert.",
+      "ライブラリのバックアップを保存しました。"
+    ],
+    "Nie udało się zapisać kopii": [
+      "Could not save backup",
+      "No se pudo guardar la copia",
+      "Impossible d'enregistrer la sauvegarde",
+      "Sicherung konnte nicht gespeichert werden",
+      "バックアップを保存できませんでした"
+    ],
+    "Przy grze jedną ręką aplikacja odtwarza partię drugiej.": [
+      "When practicing one hand, the app plays the other hand's part.",
+      "Al practicar una mano, la aplicación toca la parte de la otra.",
+      "En travaillant une seule main, l'application joue la partie de l'autre.",
+      "Beim Üben einer Hand spielt die App die andere Stimme.",
+      "片手練習ではアプリがもう一方のパートを演奏します。"
+    ],
+    "Zakres ćwiczenia": [
+      "Practice range",
+      "Intervalo de práctica",
+      "Plage de travail",
+      "Übungsbereich",
+      "練習範囲"
+    ],
+    "Tryb gry i tempo": [
+      "Mode and tempo",
+      "Modo y tempo",
+      "Mode et tempo",
+      "Modus und Tempo",
+      "モードとテンポ"
+    ],
+    "Płynnie": [
+      "Flow",
+      "Fluido",
+      "Continu",
+      "Fluss",
+      "連続"
+    ],
+    "Utwór czeka na właściwą nutę.": [
+      "The piece waits for the correct note.",
+      "La pieza espera la nota correcta.",
+      "Le morceau attend la bonne note.",
+      "Das Stück wartet auf die richtige Note.",
+      "正しい音を弾くまで曲が待機します。"
+    ],
+    "Utwór biegnie w wybranym tempie.": [
+      "The piece plays at the selected tempo.",
+      "La pieza avanza al tempo seleccionado.",
+      "Le morceau avance au tempo choisi.",
+      "Das Stück läuft im gewählten Tempo.",
+      "選択したテンポで曲が進みます。"
+    ],
+    "Graj we właściwym momencie z metronomem.": [
+      "Play in time with the metronome.",
+      "Toca a tiempo con el metrónomo.",
+      "Jouez en rythme avec le métronome.",
+      "Im Takt des Metronoms spielen.",
+      "メトロノームに合わせて演奏します。"
+    ],
+    "Tempo": [
+      "Tempo",
+      "Tempo",
+      "Tempo",
+      "Tempo",
+      "テンポ"
+    ],
+    "Wyświetlanie nut": [
+      "Note display",
+      "Visualización de notas",
+      "Affichage des notes",
+      "Notenanzeige",
+      "音符表示"
+    ],
+    "Opadające nuty": [
+      "Falling notes",
+      "Notas descendentes",
+      "Notes descendantes",
+      "Fallende Noten",
+      "落下する音符"
+    ],
+    "Pięciolinia": [
+      "Sheet music",
+      "Partitura",
+      "Partition",
+      "Notensystem",
+      "五線譜"
+    ],
+    "Rozmiar nut": [
+      "Note size",
+      "Tamaño de notas",
+      "Taille des notes",
+      "Notengröße",
+      "音符サイズ"
+    ],
+    "Rozstaw linii pięciolinii": [
+      "Staff line spacing",
+      "Espaciado del pentagrama",
+      "Espacement des lignes",
+      "Notenlinienabstand",
+      "五線の間隔"
+    ],
+    "Odstępy w poziomie": [
+      "Horizontal spacing",
+      "Espaciado horizontal",
+      "Espacement horizontal",
+      "Horizontaler Abstand",
+      "横方向の間隔"
+    ],
+    "Przywróć domyślny widok": [
+      "Reset view",
+      "Restablecer vista",
+      "Réinitialiser la vue",
+      "Ansicht zurücksetzen",
+      "表示をリセット"
+    ],
+    "Skala zapisuje się dla tego utworu osobno w pionie i poziomie. Użyj dwóch palców, aby powiększyć nuty lub przesunąć widok w pionie.": [
+      "Scale is saved for this piece separately in portrait and landscape. Use two fingers to zoom notes or pan vertically.",
+      "La escala se guarda por pieza y orientación. Usa dos dedos para ampliar las notas o desplazar la vista verticalmente.",
+      "L'échelle est enregistrée pour ce morceau en portrait et paysage. Utilisez deux doigts pour agrandir les notes ou déplacer la vue verticalement.",
+      "Skalierung pro Stück für Hoch- und Querformat gespeichert. Mit zwei Fingern Noten vergrößern oder Ansicht vertikal verschieben.",
+      "縦向きと横向きの倍率を曲ごとに保存します。2本指で音符を拡大、または表示を上下に移動できます。"
+    ],
+    "Pełną partyturę z pauzami, tonacją i ligaturami można wczytać z pliku MuseScore lub MusicXML.": [
+      "Import a complete score with rests, key signatures and ties from MuseScore or MusicXML.",
+      "Importa una partitura completa con silencios, armaduras y ligaduras desde MuseScore o MusicXML.",
+      "Importez une partition complète avec silences, armures et liaisons depuis MuseScore ou MusicXML.",
+      "Vollständige Partitur mit Pausen, Tonart und Bindungen aus MuseScore oder MusicXML importieren.",
+      "休符・調号・タイを含む完全な楽譜はMuseScoreやMusicXMLから読み込めます。"
+    ],
+    "Popraw przypisanie nut do rąk": [
+      "Correct hand assignments",
+      "Corregir asignación de manos",
+      "Corriger l'affectation des mains",
+      "Handzuordnung korrigieren",
+      "手の割り当てを修正"
+    ],
+    "Opcje ćwiczenia": [
+      "Practice settings",
+      "Ajustes de práctica",
+      "Options d'entraînement",
+      "Übungseinstellungen",
+      "練習設定"
+    ],
+    "Zastosuj": [
+      "Apply",
+      "Aplicar",
+      "Appliquer",
+      "Anwenden",
+      "適用"
+    ],
+    "Zamknij": [
+      "Close",
+      "Cerrar",
+      "Fermer",
+      "Schließen",
+      "閉じる"
+    ],
+    "Utwór nie zawiera taktów do zapętlenia.": [
+      "This piece has no bars to loop.",
+      "Esta pieza no tiene compases para repetir.",
+      "Ce morceau ne contient aucune mesure à boucler.",
+      "Dieses Stück enthält keine Takte für eine Schleife.",
+      "この曲にはループできる小節がありません。"
+    ],
+    "Cały utwór": [
+      "Whole piece",
+      "Pieza completa",
+      "Morceau entier",
+      "Ganzes Stück",
+      "曲全体"
+    ],
+    "Pętla taktów": [
+      "Loop bars",
+      "Bucle de compases",
+      "Boucle de mesures",
+      "Taktschleife",
+      "小節ループ"
+    ],
+    "Od taktu": [
+      "From bar",
+      "Desde compás",
+      "Début à la mesure",
+      "Ab Takt",
+      "開始小節"
+    ],
+    "Do taktu": [
+      "To bar",
+      "Hasta compás",
+      "Fin à la mesure",
+      "Bis Takt",
+      "終了小節"
+    ],
+    "Wybrany zakres powtarza się wraz z akompaniamentem.": [
+      "The selected range repeats with accompaniment.",
+      "El intervalo seleccionado se repite con acompañamiento.",
+      "La plage sélectionnée se répète avec l'accompagnement.",
+      "Der gewählte Bereich wiederholt sich mit Begleitung.",
+      "選択範囲が伴奏と共に繰り返されます。"
+    ],
+    "Ten zapis ma umowny podział na takty po cztery uderzenia.": [
+      "This notation uses approximate four-beat bars.",
+      "Esta notación se divide en compases aproximados de cuatro pulsos.",
+      "Cette notation est divisée en mesures approximatives de quatre temps.",
+      "Diese Notation verwendet angenäherte Takte zu vier Schlägen.",
+      "この記譜は便宜上4拍ごとに小節を区切ります。"
+    ],
+    "Pętla obejmuje takt {0}": [
+      "Loop covers bar {0}",
+      "El bucle incluye el compás {0}",
+      "La boucle couvre la mesure {0}",
+      "Schleife umfasst Takt {0}",
+      "第{0}小節をループ"
+    ],
+    "Pętla obejmuje takty {0}–{1}": [
+      "Loop covers bars {0}–{1}",
+      "El bucle incluye los compases {0}–{1}",
+      "La boucle couvre les mesures {0}–{1}",
+      "Schleife umfasst Takte {0}–{1}",
+      "{0}～{1}小節をループ"
+    ],
+    "Zmniejsz wartość „{0}” o jeden takt": [
+      "Decrease “{0}” by one bar",
+      "Reducir «{0}» un compás",
+      "Diminuer « {0} » d'une mesure",
+      "„{0}“ um einen Takt verringern",
+      "「{0}」を1小節減らす"
+    ],
+    "Zwiększ wartość „{0}” o jeden takt": [
+      "Increase “{0}” by one bar",
+      "Aumentar «{0}» un compás",
+      "Augmenter « {0} » d'une mesure",
+      "„{0}“ um einen Takt erhöhen",
+      "「{0}」を1小節増やす"
+    ],
+    "Skróty": [
+      "Quick",
+      "Atajos",
+      "Raccourcis",
+      "Kurzmenü",
+      "ショートカット"
+    ],
+    "Lewa ręka": [
+      "Left hand",
+      "Mano izquierda",
+      "Main gauche",
+      "Linke Hand",
+      "左手"
+    ],
+    "Obie ręce": [
+      "Both hands",
+      "Ambas manos",
+      "Deux mains",
+      "Beide Hände",
+      "両手"
+    ],
+    "Prawa ręka": [
+      "Right hand",
+      "Mano derecha",
+      "Main droite",
+      "Rechte Hand",
+      "右手"
+    ],
+    "Zmniejsz tempo o 5 BPM": [
+      "Decrease tempo by 5 BPM",
+      "Reducir tempo en 5 BPM",
+      "Diminuer le tempo de 5 BPM",
+      "Tempo um 5 BPM senken",
+      "テンポを5 BPM下げる"
+    ],
+    "Zwiększ tempo o 5 BPM": [
+      "Increase tempo by 5 BPM",
+      "Aumentar tempo en 5 BPM",
+      "Augmenter le tempo de 5 BPM",
+      "Tempo um 5 BPM erhöhen",
+      "テンポを5 BPM上げる"
+    ],
+    "Kl. v": [
+      "Keys v",
+      "Tec. v",
+      "Clav. v",
+      "Tast. v",
+      "鍵盤 v"
+    ],
+    "W tym fragmencie nie ma nut dla wybranej ręki.": [
+      "This section has no notes for the selected hand.",
+      "Este fragmento no tiene notas para la mano seleccionada.",
+      "Ce passage ne contient aucune note pour la main choisie.",
+      "Dieser Abschnitt enthält keine Noten für die gewählte Hand.",
+      "この区間には選択した手の音符がありません。"
+    ],
+    "Tempo {0} uderzeń na minutę": [
+      "Tempo {0} beats per minute",
+      "Tempo de {0} pulsos por minuto",
+      "Tempo de {0} temps par minute",
+      "Tempo {0} Schläge pro Minute",
+      "テンポ 毎分{0}拍"
+    ],
+    "Kl. ^": [
+      "Keys ^",
+      "Tec. ^",
+      "Clav. ^",
+      "Tast. ^",
+      "鍵盤 ^"
+    ],
+    "Ukryj klawiaturę ekranową": [
+      "Hide on-screen keyboard",
+      "Ocultar teclado en pantalla",
+      "Masquer le clavier à l'écran",
+      "Bildschirmtastatur ausblenden",
+      "画面鍵盤を非表示"
+    ],
+    "Pokaż klawiaturę ekranową": [
+      "Show on-screen keyboard",
+      "Mostrar teclado en pantalla",
+      "Afficher le clavier à l'écran",
+      "Bildschirmtastatur anzeigen",
+      "画面鍵盤を表示"
+    ],
+    "Zwiń szybkie przełączniki": [
+      "Collapse quick controls",
+      "Ocultar controles rápidos",
+      "Replier les commandes rapides",
+      "Schnellsteuerung einklappen",
+      "クイック操作を折りたたむ"
+    ],
+    "Rozwiń szybkie przełączniki": [
+      "Expand quick controls",
+      "Mostrar controles rápidos",
+      "Déployer les commandes rapides",
+      "Schnellsteuerung ausklappen",
+      "クイック操作を展開"
+    ],
+    "Biblioteka i import nut": [
+      "Library and import",
+      "Biblioteca e importación",
+      "Bibliothèque et importation",
+      "Bibliothek und Import",
+      "ライブラリとインポート"
+    ],
+    "Lekcje i postępy": [
+      "Lessons and progress",
+      "Lecciones y progreso",
+      "Leçons et progression",
+      "Lektionen und Fortschritt",
+      "レッスンと進捗"
+    ],
+    "Szukam pianina MIDI…": [
+      "Looking for a MIDI piano…",
+      "Buscando piano MIDI…",
+      "Recherche d'un piano MIDI…",
+      "MIDI-Klavier wird gesucht…",
+      "MIDIピアノを検索中…"
+    ],
+    "Jak zacząć": [
+      "Getting started",
+      "Primeros pasos",
+      "Premiers pas",
+      "Erste Schritte",
+      "使い方"
+    ],
+    "Brzmienie fortepianu • informacje": [
+      "Piano sound information",
+      "Información del sonido de piano",
+      "Informations sur le son de piano",
+      "Informationen zum Klavierklang",
+      "ピアノ音源について"
+    ],
+    "Nagrania fortepianu Yamaha C5: Alexander Holm. Salamander Grand Piano, próbki z kolekcji Tone.js audio.\n\nLicencja CC BY 3.0: https://creativecommons.org/licenses/by/3.0/\nŹródło: https://github.com/Tonejs/audio/tree/master/salamander\n\nAdaptacja w PianoApp: mono PCM 22,05 kHz, maks. 20 s, łagodne wyciszenie końcówki oraz transpozycja skrajnych dźwięków. Próbki są dołączone do aplikacji i działają offline.": [
+      "Yamaha C5 recordings by Alexander Holm. Salamander Grand Piano samples from Tone.js audio.\n\nCC BY 3.0 license: https://creativecommons.org/licenses/by/3.0/\nSource: https://github.com/Tonejs/audio/tree/master/salamander\n\nPianoApp adaptation: mono PCM 22.05 kHz, max 20 s, gentle end fade and transposition of extreme notes. Samples are included and work offline.",
+      "Grabaciones Yamaha C5 de Alexander Holm. Muestras Salamander Grand Piano de Tone.js audio.\n\nLicencia CC BY 3.0: https://creativecommons.org/licenses/by/3.0/\nFuente: https://github.com/Tonejs/audio/tree/master/salamander\n\nAdaptación PianoApp: PCM mono 22,05 kHz, máximo 20 s, fundido final suave y transposición de notas extremas. Las muestras están incluidas y funcionan sin conexión.",
+      "Enregistrements Yamaha C5 par Alexander Holm. Échantillons Salamander Grand Piano de Tone.js audio.\n\nLicence CC BY 3.0 : https://creativecommons.org/licenses/by/3.0/\nSource : https://github.com/Tonejs/audio/tree/master/salamander\n\nAdaptation PianoApp : PCM mono 22,05 kHz, 20 s max., fondu final doux et transposition des notes extrêmes. Échantillons inclus utilisables hors ligne.",
+      "Yamaha-C5-Aufnahmen von Alexander Holm. Salamander Grand Piano, Samples von Tone.js audio.\n\nLizenz CC BY 3.0: https://creativecommons.org/licenses/by/3.0/\nQuelle: https://github.com/Tonejs/audio/tree/master/salamander\n\nPianoApp-Anpassung: Mono-PCM 22,05 kHz, max. 20 s, sanftes Ausblenden und Transposition extremer Töne. Samples sind enthalten und offline nutzbar.",
+      "Alexander HolmによるYamaha C5の録音。Tone.js audioのSalamander Grand Pianoサンプル。\n\nCC BY 3.0ライセンス：https://creativecommons.org/licenses/by/3.0/\n出典：https://github.com/Tonejs/audio/tree/master/salamander\n\nPianoApp向け処理：モノラルPCM 22.05 kHz、最大20秒、滑らかなフェードアウト、音域端の移調。サンプルを内蔵しオフラインで動作します。"
+    ],
+    "Twoja biblioteka": [
+      "Your library",
+      "Tu biblioteca",
+      "Votre bibliothèque",
+      "Deine Bibliothek",
+      "ライブラリ"
+    ],
+    "Wczytaj plik z nutami": [
+      "Import score",
+      "Importar partitura",
+      "Importer une partition",
+      "Noten importieren",
+      "楽譜をインポート"
+    ],
+    "Wczytaj plik MuseScore, MusicXML, MXL, MIDI lub TXT": [
+      "Import MuseScore, MusicXML, MXL, MIDI or TXT file",
+      "Importar archivo MuseScore, MusicXML, MXL, MIDI o TXT",
+      "Importer un fichier MuseScore, MusicXML, MXL, MIDI ou TXT",
+      "MuseScore-, MusicXML-, MXL-, MIDI- oder TXT-Datei importieren",
+      "MuseScore、MusicXML、MXL、MIDI、TXTファイルをインポート"
+    ],
+    "Wklej zapis nutowy": [
+      "Paste notation",
+      "Pegar notación",
+      "Coller la notation",
+      "Notation einfügen",
+      "記譜を貼り付け"
+    ],
+    "Eksportuj kopię zapasową": [
+      "Export backup",
+      "Exportar copia de seguridad",
+      "Exporter une sauvegarde",
+      "Sicherung exportieren",
+      "バックアップをエクスポート"
+    ],
+    "Opcje": [
+      "Options",
+      "Opciones",
+      "Options",
+      "Optionen",
+      "設定"
+    ],
+    "Menu": [
+      "Menu",
+      "Menú",
+      "Menu",
+      "Menü",
+      "メニュー"
+    ],
+    "Ukryj przyciski gry": [
+      "Hide playback controls",
+      "Ocultar controles de reproducción",
+      "Masquer les commandes de lecture",
+      "Spielsteuerung ausblenden",
+      "演奏操作を非表示"
+    ],
+    "Wróć do gry": [
+      "Return to play",
+      "Volver a tocar",
+      "Revenir au jeu",
+      "Zum Spiel zurück",
+      "演奏に戻る"
+    ],
+    "Pokaż aktualną pozycję gry na pięciolinii": [
+      "Show current playing position on the staff",
+      "Mostrar la posición de reproducción en el pentagrama",
+      "Afficher la position de jeu sur la partition",
+      "Aktuelle Spielposition im Notensystem anzeigen",
+      "五線譜の現在の演奏位置を表示"
+    ],
+    "Pozycja utworu": [
+      "Piece position",
+      "Posición en la pieza",
+      "Position dans le morceau",
+      "Position im Stück",
+      "曲の位置"
+    ],
+    "Pokaż przyciski gry": [
+      "Show playback controls",
+      "Mostrar controles de reproducción",
+      "Afficher les commandes de lecture",
+      "Spielsteuerung anzeigen",
+      "演奏操作を表示"
+    ],
+    "Utwór zakończony ♪": [
+      "Piece finished ♪",
+      "Pieza terminada ♪",
+      "Morceau terminé ♪",
+      "Stück beendet ♪",
+      "曲の演奏完了 ♪"
+    ],
+    "{0}\n\nTrafione: {1}/{2}   Błędne: {3}   Pominięte: {4}": [
+      "{0}\n\nCorrect: {1}/{2}   Wrong: {3}   Missed: {4}",
+      "{0}\n\nAciertos: {1}/{2}   Errores: {3}   Omisiones: {4}",
+      "{0}\n\nJustes : {1}/{2}   Fausses : {3}   Manquées : {4}",
+      "{0}\n\nRichtig: {1}/{2}   Falsch: {3}   Verpasst: {4}",
+      "{0}\n\n正解：{1}/{2}   誤り：{3}   未演奏：{4}"
+    ],
+    "Następna lekcja": [
+      "Next lesson",
+      "Siguiente lección",
+      "Leçon suivante",
+      "Nächste Lektion",
+      "次のレッスン"
+    ],
+    "Następny utwór": [
+      "Next piece",
+      "Siguiente pieza",
+      "Morceau suivant",
+      "Nächstes Stück",
+      "次の曲"
+    ],
+    "MIDI niedostępne na tym urządzeniu": [
+      "MIDI is unavailable on this device",
+      "MIDI no está disponible en este dispositivo",
+      "MIDI indisponible sur cet appareil",
+      "MIDI auf diesem Gerät nicht verfügbar",
+      "この端末ではMIDIを利用できません"
+    ],
+    "Podłącz pianino • USB MIDI / OTG": [
+      "Connect piano • USB MIDI / OTG",
+      "Conecta el piano • USB MIDI / OTG",
+      "Connectez le piano • USB MIDI / OTG",
+      "Klavier anschließen • USB MIDI / OTG",
+      "ピアノを接続 • USB MIDI / OTG"
+    ],
+    "Łączenie z pianinem…": [
+      "Connecting to piano…",
+      "Conectando al piano…",
+      "Connexion au piano…",
+      "Verbindung zum Klavier…",
+      "ピアノに接続中…"
+    ],
+    "Nie można otworzyć MIDI. Podłącz ponownie.": [
+      "Could not open MIDI. Reconnect.",
+      "No se pudo abrir MIDI. Vuelve a conectar.",
+      "Impossible d'ouvrir MIDI. Reconnectez-vous.",
+      "MIDI konnte nicht geöffnet werden. Neu verbinden.",
+      "MIDIを開けません。再接続してください。"
+    ],
+    "Port MIDI zajęty. Zamknij inne aplikacje muzyczne.": [
+      "MIDI port busy. Close other music apps.",
+      "Puerto MIDI ocupado. Cierra otras aplicaciones musicales.",
+      "Port MIDI occupé. Fermez les autres applications musicales.",
+      "MIDI-Port belegt. Andere Musik-Apps schließen.",
+      "MIDIポートが使用中です。他の音楽アプリを閉じてください。"
+    ],
+    "Pianino połączone": [
+      "Piano connected",
+      "Piano conectado",
+      "Piano connecté",
+      "Klavier verbunden",
+      "ピアノ接続済み"
+    ],
+    "Błąd połączenia MIDI. Podłącz ponownie.": [
+      "MIDI connection error. Reconnect.",
+      "Error de conexión MIDI. Vuelve a conectar.",
+      "Erreur de connexion MIDI. Reconnectez-vous.",
+      "MIDI-Verbindungsfehler. Neu verbinden.",
+      "MIDI接続エラー。再接続してください。"
+    ],
+    "Nie udało się odtworzyć próbki fortepianu.": [
+      "Could not play piano sample.",
+      "No se pudo reproducir la muestra de piano.",
+      "Impossible de jouer l'échantillon de piano.",
+      "Klaviersample konnte nicht abgespielt werden.",
+      "ピアノサンプルを再生できませんでした。"
+    ],
+    "Nie udało się wczytać próbki pianina.": [
+      "Could not load piano sample.",
+      "No se pudo cargar la muestra de piano.",
+      "Impossible de charger l'échantillon de piano.",
+      "Klaviersample konnte nicht geladen werden.",
+      "ピアノサンプルを読み込めませんでした。"
+    ],
+    "Pięciolinia. Przeciągnij w bok, aby obejrzeć zapis.": [
+      "Sheet music. Drag sideways to browse the score.",
+      "Partitura. Desliza lateralmente para explorarla.",
+      "Partition. Faites glisser horizontalement pour la parcourir.",
+      "Notensystem. Seitlich wischen, um die Partitur anzusehen.",
+      "五線譜。横にドラッグして楽譜を確認できます。"
+    ],
+    "Opadające nuty. Przeciągnij, aby przewinąć utwór.": [
+      "Falling notes. Drag to seek through the piece.",
+      "Notas descendentes. Arrastra para desplazarte por la pieza.",
+      "Notes descendantes. Faites glisser pour parcourir le morceau.",
+      "Fallende Noten. Zum Spulen ziehen.",
+      "落下する音符。ドラッグして曲の位置を移動できます。"
+    ],
+    "1. Czytanie nut": [
+      "1. Sight-reading",
+      "1. Lectura musical",
+      "1. Lecture de notes",
+      "1. Notenlesen",
+      "1. 読譜"
+    ],
+    "3. Akordy": [
+      "3. Chords",
+      "3. Acordes",
+      "3. Accords",
+      "3. Akkorde",
+      "3. 和音"
+    ],
+    "4. Przewroty akordów": [
+      "4. Chord inversions",
+      "4. Inversiones de acordes",
+      "4. Renversements d'accords",
+      "4. Akkordumkehrungen",
+      "4. 和音の転回形"
+    ],
+    "5. Akordy w praktyce": [
+      "5. Chords in practice",
+      "5. Acordes en práctica",
+      "5. Les accords en pratique",
+      "5. Akkorde in der Praxis",
+      "5. 和音の実践"
+    ],
+    "C, D, E — pierwsze dźwięki": [
+      "C, D, E — first notes",
+      "C, D, E — primeras notas",
+      "C, D, E — premières notes",
+      "C, D, E — erste Noten",
+      "C・D・E — 最初の音"
+    ],
+    "Znajdź C, D i E na pięciolinii. 1 = kciuk, 2 = wskazujący, 3 = środkowy, 4 = serdeczny, 5 = mały. Cyfra przy nucie podpowiada palec.": [
+      "Find C, D and E on the staff. 1 = thumb, 2 = index, 3 = middle, 4 = ring, 5 = little finger. Numbers by the notes suggest fingering.",
+      "Localiza C, D y E en el pentagrama. 1 = pulgar, 2 = índice, 3 = medio, 4 = anular, 5 = meñique. Los números indican la digitación.",
+      "Repérez C, D et E sur la portée. 1 = pouce, 2 = index, 3 = majeur, 4 = annulaire, 5 = auriculaire. Les chiffres indiquent le doigté.",
+      "Finde C, D und E im Notensystem. 1 = Daumen, 2 = Zeigefinger, 3 = Mittelfinger, 4 = Ringfinger, 5 = kleiner Finger. Die Ziffern zeigen den Fingersatz.",
+      "五線譜でC・D・Eを探しましょう。1＝親指、2＝人差し指、3＝中指、4＝薬指、5＝小指。数字は指使いの目安です。"
+    ],
+    "Pięć palców C–G": [
+      "Five fingers C–G",
+      "Cinco dedos C–G",
+      "Cinq doigts C–G",
+      "Fünf Finger C–G",
+      "5本指 C～G"
+    ],
+    "Ułóż pięć palców na C–D–E–F–G. Patrz na nuty przed naciśnięciem klawisza.": [
+      "Place five fingers on C–D–E–F–G. Look at the notes before pressing the keys.",
+      "Coloca los cinco dedos sobre C–D–E–F–G. Lee las notas antes de tocar.",
+      "Placez cinq doigts sur C–D–E–F–G. Lisez les notes avant d'enfoncer les touches.",
+      "Lege fünf Finger auf C–D–E–F–G. Lies die Noten vor dem Anschlag.",
+      "5本の指をC・D・E・F・Gに置き、鍵盤を押す前に音符を読みましょう。"
+    ],
+    "Skoki co drugi dźwięk": [
+      "Skipping every other note",
+      "Saltos de tercera",
+      "Sauts d'une note sur deux",
+      "Sprünge über jede zweite Note",
+      "1音飛ばしの練習"
+    ],
+    "Czytaj C–E–G i powroty. Nie przesuwaj całej dłoni przy każdym dźwięku.": [
+      "Read C–E–G and back. Keep the hand in position instead of moving it for every note.",
+      "Lee C–E–G y regresa. Mantén la mano en posición entre las notas.",
+      "Lisez C–E–G puis revenez. Gardez la main en position entre les notes.",
+      "Lies C–E–G und zurück. Halte die Hand bei den einzelnen Noten in Position.",
+      "C・E・Gを読んで戻りましょう。音ごとに手全体を動かさずに弾きます。"
+    ],
+    "2. Rytm": [
+      "2. Rhythm",
+      "2. Ritmo",
+      "2. Rythme",
+      "2. Rhythmus",
+      "2. リズム"
+    ],
+    "Równe ćwierćnuty": [
+      "Steady quarter notes",
+      "Negras regulares",
+      "Noires régulières",
+      "Gleichmäßige Viertelnoten",
+      "均等な4分音符"
+    ],
+    "Graj C na każde uderzenie metronomu. Zaczekaj na koniec odliczania lub zacznij od razu pierwszym C. Zaliczenie wymaga trybu Rytm.": [
+      "Play C on every metronome beat. Wait for the countdown to end or start right away by playing the first C. Passing requires Rhythm mode.",
+      "Toca C en cada pulso del metrónomo. Espera a que termine la cuenta atrás o empieza ya tocando el primer do. Para aprobar, usa el modo Ritmo.",
+      "Jouez C à chaque battement du métronome. Attendez la fin du compte à rebours ou commencez tout de suite en jouant le premier do. Le mode Rythme est requis.",
+      "Spiele C zu jedem Metronomschlag. Warte den Countdown ab oder starte direkt mit dem ersten C. Zum Bestehen ist der Rhythmusmodus erforderlich.",
+      "メトロノームの各拍でCを弾きます。カウントダウンを待つか、最初のドを弾いてすぐに始めましょう。合格にはリズムモードが必要です。"
+    ],
+    "Dwa dźwięki na uderzenie": [
+      "Two notes per beat",
+      "Dos notas por pulso",
+      "Deux notes par temps",
+      "Zwei Noten pro Schlag",
+      "1拍に2音"
+    ],
+    "Licz: raz-i, dwa-i. Ósemki graj równomiernie między uderzeniami metronomu.": [
+      "Count “one-and, two-and”. Play eighth notes evenly between the metronome beats.",
+      "Cuenta «uno-y, dos-y». Toca las corcheas uniformemente entre los pulsos.",
+      "Comptez « un-et, deux-et ». Jouez les croches régulièrement entre les temps.",
+      "Zähle „eins-und, zwei-und“. Spiele Achtelnoten gleichmäßig zwischen den Metronomschlägen.",
+      "「1と、2と」と数えます。拍の間に8分音符を均等に弾きましょう。"
+    ],
+    "Ćwierćnuty i pauzy": [
+      "Quarter notes and rests",
+      "Negras y silencios",
+      "Noires et silences",
+      "Viertelnoten und Pausen",
+      "4分音符と休符"
+    ],
+    "Podczas pauzy nie naciskaj klawiszy. Utrzymuj puls i wróć na kolejne uderzenie.": [
+      "Keep the keys released during rests. Maintain the pulse and return on the next beat.",
+      "Durante el silencio, no pulses las teclas. Mantén el pulso y vuelve en el siguiente tiempo.",
+      "Pendant les silences, relâchez les touches. Gardez la pulsation et reprenez au temps suivant.",
+      "Lass die Tasten in der Pause los. Halte den Puls und spiele beim nächsten Schlag weiter.",
+      "休符の間は鍵盤を押さず、拍を保って次の拍から演奏を再開します。"
+    ],
+    "Półnuty, ćwierćnuty i ósemki": [
+      "Half, quarter and eighth notes",
+      "Blancas, negras y corcheas",
+      "Blanches, noires et croches",
+      "Halbe, Viertel- und Achtelnoten",
+      "2分・4分・8分音符"
+    ],
+    "Licz pełne uderzenia i ich połówki. Półnutę trzymaj przez dwa uderzenia; długość ma wskazówkę, a wynik ocenia naciśnięcia.": [
+      "Count full beats and their halves. Hold half notes for two beats. The duration is a guide and the score evaluates key presses.",
+      "Cuenta los pulsos completos y sus mitades. Mantén la blanca dos pulsos. La duración es orientativa y se evalúan las pulsaciones.",
+      "Comptez les temps et leurs moitiés. Tenez la blanche deux temps. La durée est indicative et le score évalue les touches.",
+      "Zähle ganze und halbe Schläge. Halbe Noten zwei Schläge halten. Die Dauer ist eine Hilfe, gewertet werden Anschläge.",
+      "1拍と半拍を数えます。2分音符は2拍保持します。長さは目安で、採点は打鍵を対象にします。"
+    ],
+    ". Naciśnij wszystkie dźwięki akordu razem, przytrzymaj i zwolnij przed powtórzeniem.": [
+      ". Press all the chord notes together, hold, and release before repeating.",
+      ". Toca todas las notas del acorde juntas, mantén y suelta antes de repetir.",
+      ". Jouez toutes les notes de l'accord simultanément, tenez-les puis relâchez avant de répéter.",
+      ". Alle Akkordtöne gleichzeitig anschlagen, halten und vor der Wiederholung loslassen.",
+      "。和音のすべての音を同時に弾き、保持してから離し、繰り返します。"
+    ],
+    "Przewroty {0}": [
+      "{0} inversions",
+      "Inversiones de {0}",
+      "Renversements de {0}",
+      "{0}-Umkehrungen",
+      "{0}の転回形"
+    ],
+    "Zagraj pozycję zasadniczą, pierwszy i drugi przewrót, a następnie wróć. Te same trzy nazwy dźwięków, inny najniższy dźwięk. Dobierz wygodne palcowanie bez napinania dłoni.": [
+      "Play root position, first and second inversion, then return. The three note names stay the same while the lowest changes. Choose comfortable fingering and relax your hand.",
+      "Toca posición fundamental, primera y segunda inversión, y vuelve. Las tres notas son las mismas, cambia la más grave. Usa una digitación cómoda y relaja la mano.",
+      "Jouez la position fondamentale, le premier et le deuxième renversement, puis revenez. Les trois notes restent les mêmes, la basse change. Choisissez un doigté confortable et détendez la main.",
+      "Spiele Grundstellung, erste und zweite Umkehrung und zurück. Die drei Töne bleiben gleich, der tiefste ändert sich. Wähle einen bequemen Fingersatz und entspanne die Hand.",
+      "基本形、第1転回形、第2転回形の順に弾いて戻ります。3つの音名は同じで最低音が変わります。手に力を入れず、弾きやすい指使いを選びましょう。"
+    ],
+    "pozycja zasadnicza": [
+      "root position",
+      "posición fundamental",
+      "position fondamentale",
+      "Grundstellung",
+      "基本形"
+    ],
+    "I przewrót": [
+      "first inversion",
+      "primera inversión",
+      "premier renversement",
+      "1. Umkehrung",
+      "第1転回形"
+    ],
+    "II przewrót": [
+      "second inversion",
+      "segunda inversión",
+      "deuxième renversement",
+      "2. Umkehrung",
+      "第2転回形"
+    ],
+    "6. Gamy": [
+      "6. Scales",
+      "6. Escalas",
+      "6. Gammes",
+      "6. Tonleitern",
+      "6. 音階"
+    ],
+    "Gama C-dur": [
+      "C major scale",
+      "Escala de do mayor (C)",
+      "Gamme de do majeur (C)",
+      "C-Dur-Tonleiter",
+      "ハ長調（C）の音階"
+    ],
+    "Graj powoli w górę i w dół. Zwróć uwagę na zmianę pozycji kciuka. Palcowanie jest podpowiedzią; aplikacja nie rozpoznaje użytego palca.": [
+      "Play slowly up and down. Notice the thumb crossing. Fingering is a suggestion and the app cannot detect your actual finger.",
+      "Toca despacio en ambas direcciones. Observa el paso del pulgar. La digitación es orientativa y la aplicación no detecta qué dedo usas.",
+      "Jouez lentement en montant puis en descendant. Observez le passage du pouce. Le doigté est indicatif, l'application ne détecte pas le doigt utilisé.",
+      "Spiele langsam auf und ab. Achte auf den Daumenwechsel. Der Fingersatz ist eine Empfehlung, die App erkennt den verwendeten Finger nicht.",
+      "ゆっくり上行・下行します。親指のくぐらせ方に注意しましょう。指使いは目安で、実際に使った指は検出しません。"
+    ],
+    "Gama G-dur": [
+      "G major scale",
+      "Escala de sol mayor (G)",
+      "Gamme de sol majeur (G)",
+      "G-Dur-Tonleiter",
+      "ト長調（G）の音階"
+    ],
+    "W tej gamie F jest podwyższone do F♯. Ćwicz zmianę pozycji dłoni bez przyspieszania.": [
+      "In this scale F is raised to F♯. Practice shifting hand position without speeding up.",
+      "En esta escala F sube a F♯. Practica el cambio de posición sin acelerar.",
+      "Dans cette gamme, F devient F♯. Travaillez le changement de position sans accélérer.",
+      "In dieser Tonleiter wird F zu Fis erhöht. Übe den Handwechsel ohne Beschleunigung.",
+      "この音階ではFがF♯になります。速度を上げずに手の位置を移動しましょう。"
+    ],
+    "Gama a-moll naturalna": [
+      "A natural minor scale",
+      "Escala de la menor natural (Am)",
+      "Gamme de la mineur naturel (Am)",
+      "a-Moll-Tonleiter (natürlich)",
+      "イ短調（自然短音階）"
+    ],
+    "Gama a-moll naturalna korzysta z białych klawiszy. Graj spokojnie i równomiernie.": [
+      "A natural minor uses white keys. Play calmly and evenly.",
+      "La menor natural usa teclas blancas. Toca con calma y regularidad.",
+      "La gamme de la mineur naturel utilise les touches blanches. Jouez calmement et régulièrement.",
+      "Natürliches a-Moll verwendet weiße Tasten. Spiele ruhig und gleichmäßig.",
+      "自然イ短調は白鍵を使います。落ち着いて均等に演奏しましょう。"
+    ],
+    "7. Współpraca rąk": [
+      "7. Hand coordination",
+      "7. Coordinación de manos",
+      "7. Coordination des mains",
+      "7. Handkoordination",
+      "7. 両手の協調"
+    ],
+    "Dwie ręce — wspólny puls": [
+      "Both hands — shared pulse",
+      "Ambas manos — pulso común",
+      "Deux mains — pulsation commune",
+      "Beide Hände — gemeinsamer Puls",
+      "両手で同じ拍"
+    ],
+    "Obie ręce naciskają dźwięki jednocześnie, w odstępie oktawy. Najpierw zagraj wolno w trybie Czekaj.": [
+      "Both hands play together an octave apart. First try slowly in Wait mode.",
+      "Las manos tocan a la vez con una octava de separación. Empieza despacio en modo Esperar.",
+      "Les deux mains jouent ensemble à une octave d'écart. Commencez lentement en mode Attente.",
+      "Beide Hände spielen gleichzeitig im Oktavabstand. Beginne langsam im Wartemodus.",
+      "両手で1オクターブ離れた音を同時に弾きます。まず待機モードでゆっくり練習しましょう。"
+    ],
+    "Długi bas i melodia": [
+      "Sustained bass and melody",
+      "Bajo sostenido y melodía",
+      "Basse tenue et mélodie",
+      "Gehaltene Bassnote und Melodie",
+      "長い低音と旋律"
+    ],
+    "Lewa ręka trzyma C przez cały takt, a prawa gra cztery ćwierćnuty. Nie puszczaj basu przy zmianie nuty prawej ręki.": [
+      "The left hand holds C for the full bar while the right plays four quarter notes. Keep the bass held as the right-hand notes change.",
+      "La mano izquierda mantiene C todo el compás y la derecha toca cuatro negras. Mantén el bajo al cambiar las notas de la derecha.",
+      "La main gauche tient C pendant toute la mesure, la droite joue quatre noires. Laissez la basse tenue pendant les changements de la main droite.",
+      "Die linke Hand hält C den ganzen Takt, die rechte spielt vier Viertelnoten. Halte den Bass beim Wechsel der rechten Noten.",
+      "左手はCを1小節保持し、右手は4分音符を4つ弾きます。右手の音が変わっても低音を保持します。"
+    ],
+    "Klucz basowy • od G do D": [
+      "Bass clef • G to D",
+      "Clave de fa • de G a D",
+      "Clé de fa • de G à D",
+      "Bassschlüssel • G bis D",
+      "ヘ音記号 • GからD"
+    ],
+    "Znajdź G na dolnej linii klucza basowego i czytaj w górę do D. W ostatnim takcie utrzymaj długi dźwięk.": [
+      "Find G on the bottom line of the bass clef and read upwards to D. Sustain the last long note.",
+      "Localiza G en la línea inferior de la clave de fa y lee hasta D. Mantén la nota larga final.",
+      "Repérez G sur la ligne inférieure en clé de fa et montez jusqu'à D. Tenez la dernière note longue.",
+      "Finde G auf der untersten Linie im Bassschlüssel und lies aufwärts bis D. Halte die letzte lange Note.",
+      "ヘ音記号の一番下の線にあるGを探し、Dまで上行して読みます。最後の長い音を保持しましょう。"
+    ],
+    "Klucz wiolinowy • zmiana pozycji": [
+      "Treble clef • changing position",
+      "Clave de sol • cambio de posición",
+      "Clé de sol • changement de position",
+      "Violinschlüssel • Positionswechsel",
+      "ト音記号 • ポジション移動"
+    ],
+    "Zacznij w okolicy środkowego C. Podczas krótkiej pauzy przenieś rękę do G i odczytaj dalszy ciąg w wyższym rejestrze.": [
+      "Start near middle C. During the short rest, move your hand to G and continue reading in the higher register.",
+      "Empieza cerca del C central. Durante el silencio, lleva la mano a G y continúa leyendo en el registro agudo.",
+      "Commencez près du do central (C). Pendant le court silence, déplacez la main vers G et poursuivez dans le registre aigu.",
+      "Beginne beim mittleren C. Während der kurzen Pause die Hand nach G verschieben und höher weiterlesen.",
+      "中央のC付近から始めます。短い休符の間に手をGへ移動し、高い音域を読み続けましょう。"
+    ],
+    "Czytanie w metrum 3/4": [
+      "Reading in 3/4 time",
+      "Lectura en compás de 3/4",
+      "Lecture en mesure à 3/4",
+      "Lesen im 3/4-Takt",
+      "3/4拍子の読譜"
+    ],
+    "Licz po trzy ćwierćnuty w takcie. W drugim takcie zagraj dwie ósemki po półnucie, a w trzecim przeczekaj pierwsze uderzenie.": [
+      "Count three quarter notes per bar. In bar two, play two eighth notes after the half note. Rest on the first beat of bar three.",
+      "Cuenta tres negras por compás. En el segundo, toca dos corcheas después de la blanca. Haz silencio en el primer pulso del tercero.",
+      "Comptez trois noires par mesure. À la deuxième mesure, jouez deux croches après la blanche. Attendez le premier temps de la troisième.",
+      "Zähle drei Viertel pro Takt. Im zweiten Takt zwei Achtel nach der halben Note spielen. Im dritten Takt den ersten Schlag pausieren.",
+      "1小節を3拍で数えます。第2小節は2分音符の後に8分音符を2つ、第3小節の最初の拍は休符です。"
+    ],
+    "Linie dodane i skoki między oktawami": [
+      "Ledger lines and octave jumps",
+      "Líneas adicionales y saltos de octava",
+      "Lignes supplémentaires et sauts d'octave",
+      "Hilfslinien und Oktavsprünge",
+      "加線とオクターブの跳躍"
+    ],
+    "W kluczu wiolinowym znajdź C pod pięciolinią oraz A i C nad nią. Przed skokiem policz linie dodane i zaplanuj przesunięcie dłoni.": [
+      "In treble clef, find C below the staff, and A and C above it. Count the ledger lines and plan your hand movement before jumping.",
+      "En clave de sol, encuentra C bajo el pentagrama y A y C encima. Cuenta las líneas adicionales y prepara el movimiento antes del salto.",
+      "En clé de sol, trouvez C sous la portée puis A et C au-dessus. Comptez les lignes supplémentaires et préparez le déplacement de la main.",
+      "Finde im Violinschlüssel C unter dem System sowie A und C darüber. Zähle die Hilfslinien und plane den Handwechsel vor dem Sprung.",
+      "ト音記号の五線の下のC、上のAとCを探します。跳躍の前に加線を数え、手の移動を準備します。"
+    ],
+    "Znaki przy kluczu • G-dur": [
+      "Key signature • G major",
+      "Armadura • sol mayor (G)",
+      "Armure • sol majeur (G)",
+      "Tonartvorzeichen • G-Dur",
+      "調号 • ト長調（G）"
+    ],
+    "Krzyżyk przy kluczu podwyższa każde F do F♯. Odczytaj znak raz przed rozpoczęciem, a potem stosuj go także w kolejnych taktach.": [
+      "The sharp in the key signature raises every F to F♯. Read the signature before you start and apply it throughout the following bars.",
+      "El sostenido de la armadura eleva todos los F a F♯. Léelo antes de empezar y aplícalo en los compases siguientes.",
+      "Le dièse de l'armure élève chaque F en F♯. Lisez l'armure avant de commencer et appliquez-la aux mesures suivantes.",
+      "Das Kreuz der Tonart erhöht jedes F zu Fis. Lies das Vorzeichen vor dem Beginn und beachte es in allen folgenden Takten.",
+      "調号のシャープで全てのFがF♯になります。始める前に調号を確認し、以後の小節でも適用しましょう。"
+    ],
+    "Bemol i kasownik • F-dur": [
+      "Flat and natural • F major",
+      "Bemol y becuadro • fa mayor (F)",
+      "Bémol et bécarre • fa majeur (F)",
+      "B und Auflösungszeichen • F-Dur",
+      "フラットとナチュラル • ヘ長調（F）"
+    ],
+    "W tonacji F-dur graj B♭ zgodnie ze znakiem przy kluczu. W drugim takcie kasownik przywraca H. Po kresce taktowej znów obowiązuje B♭.": [
+      "In F major play B♭ according to the key signature. In bar two, the natural restores B. After the barline, B♭ applies again.",
+      "En fa mayor toca B♭ según la armadura. En el segundo compás, el becuadro restaura B natural. Tras la barra vuelve a regir B♭.",
+      "En fa majeur, jouez B♭ selon l'armure. À la deuxième mesure, le bécarre rétablit B naturel. Après la barre de mesure, B♭ s'applique à nouveau.",
+      "In F-Dur gilt B gemäß Tonart. Im zweiten Takt stellt das Auflösungszeichen H wieder her. Nach dem Taktstrich gilt wieder B.",
+      "ヘ長調では調号に従いB♭を弾きます。第2小節のナチュラルはBに戻します。小節線の後は再びB♭になります。"
+    ],
+    "Dwie pięciolinie • niezależne partie": [
+      "Grand staff • independent parts",
+      "Gran pentagrama • partes independientes",
+      "Double portée • parties indépendantes",
+      "Doppelsystem • unabhängige Stimmen",
+      "大譜表 • 独立したパート"
+    ],
+    "Czytaj takt w obu kluczach przed zagraniem. Bas zaczyna na pierwszym uderzeniu, prawa ręka czasem wchodzi dopiero po pauzie.": [
+      "Read each bar in both clefs before playing. Bass starts on the first beat, while the right hand sometimes enters after a rest.",
+      "Lee cada compás en ambas claves antes de tocar. El bajo empieza en el primer pulso y la derecha a veces entra tras un silencio.",
+      "Lisez chaque mesure dans les deux clés avant de jouer. La basse commence sur le premier temps, la main droite entre parfois après un silence.",
+      "Lies den Takt in beiden Schlüsseln vor dem Spielen. Der Bass beginnt auf dem ersten Schlag, die rechte Hand teils nach einer Pause.",
+      "演奏前に両方の音部記号で小節を読みます。低音は最初の拍から始まり、右手は休符の後に入ることがあります。"
+    ],
+    "Czytanie a vista • synkopy i dwudźwięki": [
+      "Sight-reading • syncopation and double notes",
+      "Lectura a primera vista • síncopas y dobles notas",
+      "Lecture à vue • syncopes et doubles notes",
+      "Blattspiel • Synkopen und Doppelgriffe",
+      "初見奏 • シンコペーションと重音"
+    ],
+    "Przeczytaj oba klucze i odlicz wstęp. Bas wyznacza puls, a część nut prawej ręki wchodzi na „i”. W czwartym takcie traf oba dźwięki razem.": [
+      "Read both clefs and count in. Bass sets the pulse; some right-hand notes enter on the “and”. In bar four, hit both notes together.",
+      "Lee ambas claves y cuenta la entrada. El bajo marca el pulso y algunas notas de la derecha entran en el «y». En el cuarto compás toca ambas notas juntas.",
+      "Lisez les deux clés et comptez l'introduction. La basse donne la pulsation, certaines notes de droite entrent sur le « et ». À la quatrième mesure, jouez les deux notes ensemble.",
+      "Lies beide Schlüssel und zähle ein. Der Bass gibt den Puls, einige rechte Noten kommen auf „und“. Im vierten Takt beide Töne gleichzeitig spielen.",
+      "両方の音部記号を読み、カウントインを数えます。低音が拍を刻み、右手の一部は裏拍に入ります。第4小節は2音を同時に弾きましょう。"
+    ],
+    "1. Od tercji do trójdźwięku": [
+      "1. From thirds to triads",
+      "1. De terceras a tríadas",
+      "1. Des tierces aux triades",
+      "1. Von Terzen zu Dreiklängen",
+      "1. 3度から三和音へ"
+    ],
+    "Porównaj tercję wielką C–E z małą C–E♭. Dodaj do nich G, aby usłyszeć różnicę między C-dur i c-moll.": [
+      "Compare the major third C–E with the minor C–E♭. Add G to hear the difference between C major and C minor.",
+      "Compara la tercera mayor C–E con la menor C–E♭. Añade G para oír la diferencia entre C mayor y C menor.",
+      "Comparez la tierce majeure C–E avec la mineure C–E♭. Ajoutez G pour entendre la différence entre do majeur et do mineur.",
+      "Vergleiche die große Terz C–E mit der kleinen C–Es. Füge G hinzu, um C-Dur und c-Moll zu unterscheiden.",
+      "長3度C–Eと短3度C–E♭を比べます。Gを加えてCメジャーとCマイナーの違いを聞きましょう。"
+    ],
+    "2. Bliskie przewroty w progresji": [
+      "2. Close-position inversions in a progression",
+      "2. Inversiones cercanas en una progresión",
+      "2. Renversements rapprochés dans une progression",
+      "2. Nahe Umkehrungen in einer Akkordfolge",
+      "2. 近い転回形でのコード進行"
+    ],
+    "Zagraj C, G/H, a-moll i F/A. Szukaj wspólnych dźwięków i prowadź pozostałe palce do najbliższego klawisza.": [
+      "Play C, G/B, A minor and F/A. Look for common notes and move the other fingers to the nearest key.",
+      "Toca C, G/B, Am y F/A. Busca notas comunes y mueve los otros dedos a la tecla más cercana.",
+      "Jouez C, G/B, Am et F/A. Repérez les notes communes et déplacez les autres doigts vers la touche la plus proche.",
+      "Spiele C, G/H, a-Moll und F/A. Suche gemeinsame Töne und führe die übrigen Finger zur nächsten Taste.",
+      "C、G/B、Am、F/Aを弾きます。共通音を探し、他の指は最も近い鍵盤に移動しましょう。"
+    ],
+    "3. Akord pełny i rozłożony": [
+      "3. Block and broken chords",
+      "3. Acordes simultáneos y arpegiados",
+      "3. Accords plaqués et brisés",
+      "3. Geblockte und gebrochene Akkorde",
+      "3. 和音と分散和音"
+    ],
+    "W każdym takcie zagraj trzy nuty razem, potem odczytaj je pojedynczo jako ósemki. Przy rozłożonym akordzie pilnuj równego pulsu.": [
+      "In each bar, play three notes together, then read them individually as eighth notes. Keep an even pulse during the broken chord.",
+      "En cada compás toca tres notas juntas y luego léelas por separado como corcheas. Mantén un pulso regular en el arpegio.",
+      "Dans chaque mesure, jouez trois notes ensemble puis séparément en croches. Gardez une pulsation régulière pendant l'accord brisé.",
+      "In jedem Takt drei Töne zugleich, danach einzeln als Achtel lesen. Beim gebrochenen Akkord den gleichmäßigen Puls halten.",
+      "各小節で3音を同時に弾き、その後8分音符として1音ずつ読みます。分散和音では拍を均等に保ちましょう。"
+    ],
+    "4. Kadencja w a-moll • E7 i Am": [
+      "4. A minor cadence • E7 and Am",
+      "4. Cadencia en la menor • E7 y Am",
+      "4. Cadence en la mineur • E7 et Am",
+      "4. Kadenz in a-Moll • E7 und Am",
+      "4. イ短調の終止 • E7とAm"
+    ],
+    "Posłuchaj, jak G♯ z E7 przechodzi o półton do A. W trzecim takcie przeczytaj ten ruch również w zwartej pozycji akordów.": [
+      "Hear G♯ in E7 move a semitone to A. In bar three, read the same movement in a close chord position.",
+      "Escucha cómo G♯ de E7 pasa un semitono a A. En el tercer compás lee el mismo movimiento en posición cerrada.",
+      "Écoutez G♯ de E7 monter d'un demi-ton vers A. À la troisième mesure, lisez ce mouvement en position serrée.",
+      "Höre, wie Gis aus E7 einen Halbton nach A steigt. Lies im dritten Takt dieselbe Bewegung in enger Akkordlage.",
+      "E7のG♯が半音上のAに進むのを聞きます。第3小節では密集した和音配置でも同じ動きを読みましょう。"
+    ],
+    "5. Septymy • C7, Cmaj7 i Cm7": [
+      "5. Seventh chords • C7, Cmaj7 and Cm7",
+      "5. Acordes de séptima • C7, Cmaj7 y Cm7",
+      "5. Accords de septième • C7, Cmaj7 et Cm7",
+      "5. Septakkorde • C7, Cmaj7 und Cm7",
+      "5. 七の和音 • C7・Cmaj7・Cm7"
+    ],
+    "Porównaj C7 z B♭, Cmaj7 z H oraz Cm7 z E♭ i B♭. W ostatnim takcie przejdź z C7 do F, pilnując każdego z czterech głosów.": [
+      "Compare C7 with B♭, Cmaj7 with B, and Cm7 with E♭ and B♭. In the last bar move from C7 to F, following all four voices.",
+      "Compara C7 con B♭, Cmaj7 con B y Cm7 con E♭ y B♭. En el último compás pasa de C7 a F siguiendo las cuatro voces.",
+      "Comparez C7 avec B♭, Cmaj7 avec B, et Cm7 avec E♭ et B♭. À la dernière mesure passez de C7 à F en suivant les quatre voix.",
+      "Vergleiche C7 mit B, Cmaj7 mit H und Cm7 mit Es und B. Gehe im letzten Takt von C7 zu F und verfolge alle vier Stimmen.",
+      "B♭を含むC7、Bを含むCmaj7、E♭とB♭を含むCm7を比較します。最後の小節では4声を意識してC7からFへ進みます。"
+    ],
+    "6. Bas i trzy głosy w prawej ręce": [
+      "6. Bass and three right-hand voices",
+      "6. Bajo y tres voces en la mano derecha",
+      "6. Basse et trois voix à la main droite",
+      "6. Bass und drei Stimmen rechts",
+      "6. 低音と右手の3声"
+    ],
+    "Zagraj podstawę akordu lewą ręką i przytrzymaj ją przez pół taktu. W prawej ręce jak najmniej przesuwaj palce między pozycjami.": [
+      "Play the chord root with the left hand and hold it for half a bar. Minimize right-hand finger movement between positions.",
+      "Toca la fundamental con la izquierda y mantenla medio compás. Reduce al mínimo el movimiento de los dedos de la derecha entre posiciones.",
+      "Jouez la fondamentale de l'accord à gauche et tenez-la une demi-mesure. Limitez les déplacements des doigts de la main droite.",
+      "Spiele den Grundton links und halte ihn einen halben Takt. Bewege die rechten Finger zwischen den Lagen möglichst wenig.",
+      "左手で和音の根音を弾き、半小節保持します。右手の指はポジション間の移動を最小限にしましょう。"
+    ],
+    "7. Kadencje jazzowe • II–V–I i iiø–V–i": [
+      "7. Jazz cadences • ii–V–I and iiø–V–i",
+      "7. Cadencias de jazz • ii–V–I y iiø–V–i",
+      "7. Cadences jazz • ii–V–I et iiø–V–i",
+      "7. Jazzkadenzen • ii–V–I und iiø–V–i",
+      "7. ジャズの終止 • ii–V–Iとiiø–V–i"
+    ],
+    "Najpierw odczytaj Dm7–G7–Cmaj7. Potem zagraj h-moll septymowy z obniżoną kwintą, E7 i Am7. Śledź półtonowe przejścia między głosami.": [
+      "Read Dm7–G7–Cmaj7 first. Then play B half-diminished seventh, E7 and Am7. Follow semitone movements between voices.",
+      "Lee primero Dm7–G7–Cmaj7. Después toca B semidisminuido, E7 y Am7. Sigue los movimientos de semitono entre voces.",
+      "Lisez d'abord Dm7–G7–Cmaj7. Jouez ensuite B demi-diminué, E7 et Am7. Suivez les déplacements d'un demi-ton entre les voix.",
+      "Lies zuerst Dm7–G7–Cmaj7. Spiele dann H halbvermindert, E7 und Am7. Verfolge Halbtonbewegungen zwischen den Stimmen.",
+      "まずDm7–G7–Cmaj7を読みます。次にBm7♭5、E7、Am7を弾き、各声部の半音の動きを追いましょう。"
+    ],
+    "8. Progresja z synkopowanymi wejściami": [
+      "8. Progression with syncopated entries",
+      "8. Progresión con entradas sincopadas",
+      "8. Progression avec entrées syncopées",
+      "8. Akkordfolge mit synkopierten Einsätzen",
+      "8. シンコペーションのコード進行"
+    ],
+    "Lewa ręka utrzymuje puls na pierwszym i trzecim uderzeniu. Prawa wchodzi po pauzie na „i”, a ostatni akord kończy frazę razem z basem.": [
+      "The left hand keeps the pulse on beats one and three. The right enters after a rest on the “and”; the final chord ends the phrase together with the bass.",
+      "La izquierda mantiene el pulso en el primer y tercer tiempo. La derecha entra tras un silencio en el «y» y el acorde final cierra la frase con el bajo.",
+      "La main gauche maintient la pulsation sur les premier et troisième temps. La droite entre après un silence sur le « et », et l'accord final conclut avec la basse.",
+      "Links den Puls auf eins und drei halten. Rechts nach einer Pause auf „und“ einsetzen; der letzte Akkord schließt gemeinsam mit dem Bass ab.",
+      "左手は第1拍と第3拍を刻みます。右手は休符後の裏拍から入り、最後の和音は低音と共にフレーズを締めくくります。"
+    ],
+    "Pierwsze kroki": [
+      "First steps",
+      "Primeros pasos",
+      "Premiers pas",
+      "Erste Schritte",
+      "最初のステップ"
+    ],
+    "Własne ćwiczenie • C-dur": [
+      "Practice exercise • C major",
+      "Ejercicio • do mayor (C)",
+      "Exercice • do majeur (C)",
+      "Übung • C-Dur",
+      "練習曲 • ハ長調（C）"
+    ],
+    "Lekcja akordów": [
+      "Chord lesson",
+      "Lección de acordes",
+      "Leçon d'accords",
+      "Akkordlektion",
+      "和音レッスン"
+    ],
+    "C-dur": [
+      "C major",
+      "Do mayor (C)",
+      "Do majeur (C)",
+      "C-Dur",
+      "Cメジャー"
+    ],
+    "F-dur": [
+      "F major",
+      "Fa mayor (F)",
+      "Fa majeur (F)",
+      "F-Dur",
+      "Fメジャー"
+    ],
+    "G-dur": [
+      "G major",
+      "Sol mayor (G)",
+      "Sol majeur (G)",
+      "G-Dur",
+      "Gメジャー"
+    ],
+    "a-moll": [
+      "A minor",
+      "La menor (Am)",
+      "La mineur (Am)",
+      "a-Moll",
+      "Aマイナー"
+    ],
+    "e-moll": [
+      "E minor",
+      "Mi menor (Em)",
+      "Mi mineur (Em)",
+      "e-Moll",
+      "Eマイナー"
+    ],
+    "d-moll": [
+      "D minor",
+      "Re menor (Dm)",
+      "Ré mineur (Dm)",
+      "d-Moll",
+      "Dマイナー"
+    ],
+    "D-dur": [
+      "D major",
+      "Re mayor (D)",
+      "Ré majeur (D)",
+      "D-Dur",
+      "Dメジャー"
+    ],
+    "A-dur": [
+      "A major",
+      "La mayor (A)",
+      "La majeur (A)",
+      "A-Dur",
+      "Aメジャー"
+    ],
+    "E-dur": [
+      "E major",
+      "Mi mayor (E)",
+      "Mi majeur (E)",
+      "E-Dur",
+      "Eメジャー"
+    ],
+    "h-moll (ang. Bm)": [
+      "B minor (Bm)",
+      "Si menor (Bm)",
+      "Si mineur (Bm)",
+      "h-Moll",
+      "Bマイナー（Bm）"
+    ],
+    "G septymowy": [
+      "G dominant seventh",
+      "Sol séptima de dominante",
+      "Sol septième de dominante",
+      "G-Dominantseptakkord",
+      "Gドミナントセブンス"
+    ],
+    "C septymowy": [
+      "C dominant seventh",
+      "Do séptima de dominante",
+      "Do septième de dominante",
+      "C-Dominantseptakkord",
+      "Cドミナントセブンス"
+    ],
+    "D septymowy": [
+      "D dominant seventh",
+      "Re séptima de dominante",
+      "Ré septième de dominante",
+      "D-Dominantseptakkord",
+      "Dドミナントセブンス"
+    ],
+    "A septymowy": [
+      "A dominant seventh",
+      "La séptima de dominante",
+      "La septième de dominante",
+      "A-Dominantseptakkord",
+      "Aドミナントセブンス"
+    ],
+    "E septymowy": [
+      "E dominant seventh",
+      "Mi séptima de dominante",
+      "Mi septième de dominante",
+      "E-Dominantseptakkord",
+      "Eドミナントセブンス"
+    ],
+    "Akord {0} • {1}": [
+      "Chord {0} • {1}",
+      "Acorde {0} • {1}",
+      "Accord {0} • {1}",
+      "Akkord {0} • {1}",
+      "和音 {0} • {1}"
+    ],
+    " • 4 powtórzenia": [
+      " • 4 repetitions",
+      " • 4 repeticiones",
+      " • 4 répétitions",
+      " • 4 Wiederholungen",
+      " • 4回繰り返し"
+    ],
+    "Zmiany akordów • 2 obiegi": [
+      "Chord changes • 2 rounds",
+      "Cambios de acordes • 2 vueltas",
+      "Changements d'accords • 2 tours",
+      "Akkordwechsel • 2 Durchgänge",
+      "コード変更 • 2周"
+    ],
+    "Brak partytury Can't Help Falling in Love.": [
+      "Can't Help Falling in Love score is missing.",
+      "Falta la partitura de Can't Help Falling in Love.",
+      "La partition de Can't Help Falling in Love est absente.",
+      "Die Partitur zu Can't Help Falling in Love fehlt.",
+      "Can't Help Falling in Loveの楽譜がありません。"
+    ],
+    "Partia fortepianu z dostarczonego PDF: 23 takty, metrum 12/8. ": [
+      "Piano part from the supplied PDF: 23 bars, 12/8 time. ",
+      "Parte de piano del PDF proporcionado: 23 compases, 12/8. ",
+      "Partie de piano du PDF fourni : 23 mesures, 12/8. ",
+      "Klavierstimme aus dem bereitgestellten PDF: 23 Takte, 12/8. ",
+      "提供PDFのピアノパート：23小節、12/8拍子。"
+    ],
+    "Prawa ręka = środkowa pięciolinia oryginału, lewa = dolna. Osobna górna partia wokalna nie jest grana przez ręce. ": [
+      "Right hand uses the middle staff, left the lower staff. The separate top vocal staff is not played. ",
+      "La derecha usa el pentagrama central y la izquierda el inferior. La voz superior separada se omite. ",
+      "La main droite utilise la portée centrale, la gauche l'inférieure. La portée vocale supérieure est omise. ",
+      "Rechts mittleres, links unteres Notensystem. Die separate obere Gesangsstimme entfällt. ",
+      "右手は中央の五線、左手は下の五線です。上の独立した歌唱パートは演奏しません。"
+    ],
+    "PDF nie podaje tempa: ustawiono ćwierćnutę = 90 BPM (60 ćwierćnut z kropką/min); tempo możesz zmienić w opcjach. ": [
+      "The PDF has no tempo indication. Quarter note = 90 BPM (60 dotted quarters/min); adjust tempo in options. ",
+      "El PDF no indica tempo. Negra = 90 BPM (60 negras con puntillo/min); ajusta el tempo en opciones. ",
+      "Le PDF n'indique pas de tempo : noire = 90 BPM (60 noires pointées/min). Modifiez le tempo dans les options. ",
+      "Das PDF enthält keine Tempoangabe: Viertel = 90 BPM (60 punktierte Viertel/min). Tempo in Optionen anpassen. ",
+      "PDFにテンポ指定がないため4分音符＝90 BPM（付点4分音符＝毎分60）に設定しています。設定で変更できます。"
+    ],
+    "Zapis odtwarzany raz, w kolejności zapisanych taktów, bez dodatkowych powtórzeń zwrotek wynikających z tekstu.": [
+      "Play once in written bar order, without extra verse repeats from the lyrics.",
+      "Se toca una vez en el orden de los compases escritos, sin repeticiones adicionales de estrofas.",
+      "Joué une fois dans l'ordre écrit des mesures, sans reprises supplémentaires des couplets.",
+      "Einmal in notierter Taktfolge spielen, ohne zusätzliche Strophenwiederholungen.",
+      "記譜された小節の順に1回演奏し、歌詞による追加の反復は行いません。"
+    ],
+    "Brak wbudowanej partytury Piano Man.": [
+      "The built-in Piano Man score is missing.",
+      "Falta la partitura incluida de Piano Man.",
+      "La partition intégrée de Piano Man est absente.",
+      "Die integrierte Piano-Man-Partitur fehlt.",
+      "内蔵のPiano Manの楽譜がありません。"
+    ],
+    "Opracowanie z dostarczonego PDF SheetMusicGo: 90 taktów, metrum 3/4, tempo 152. ": [
+      "Arrangement from the supplied SheetMusicGo PDF: 90 bars, 3/4, tempo 152. ",
+      "Arreglo del PDF SheetMusicGo: 90 compases, 3/4, tempo 152. ",
+      "Arrangement du PDF SheetMusicGo : 90 mesures, 3/4, tempo 152. ",
+      "Bearbeitung aus dem SheetMusicGo-PDF: 90 Takte, 3/4, Tempo 152. ",
+      "SheetMusicGo PDFの編曲：90小節、3/4拍子、テンポ152。"
+    ],
+    "Prawa ręka = górna pięciolinia, lewa = dolna, również po zmianie klucza. ": [
+      "Right hand uses the upper staff and left the lower, even after clef changes. ",
+      "La derecha usa el pentagrama superior y la izquierda el inferior, incluso al cambiar la clave. ",
+      "La droite utilise la portée supérieure, la gauche l'inférieure, même après un changement de clé. ",
+      "Rechts oberes, links unteres Notensystem, auch nach Schlüsselwechsel. ",
+      "音部記号が変わっても右手は上の五線、左手は下の五線です。"
+    ],
+    "Zachowane długości i wiązania nut. Pedał, dynamika, końcowe ritardando i fermata nie są odtwarzane.": [
+      "Note durations and ties are retained. Pedal, dynamics, final ritardando and fermata are not played.",
+      "Se conservan las duraciones y ligaduras. El pedal, la dinámica, el ritardando final y la fermata se omiten.",
+      "Durées et liaisons conservées. Pédale, nuances, ritardando final et point d'orgue omis.",
+      "Notenlängen und Haltebögen bleiben erhalten. Pedal, Dynamik, abschließendes Ritardando und Fermate entfallen.",
+      "音符の長さとタイは保持します。ペダル、強弱、最後のリタルダンド、フェルマータは再現しません。"
+    ],
+    "MIDI {0} / kanał {1}: {2}": [
+      "MIDI {0} / channel {1}: {2}",
+      "MIDI {0} / canal {1}: {2}",
+      "MIDI {0} / canal {1} : {2}",
+      "MIDI {0} / Kanal {1}: {2}",
+      "MIDI {0} / チャンネル {1}：{2}"
+    ],
+    "{0} / pięciolinia {1} / głos {2}": [
+      "{0} / staff {1} / voice {2}",
+      "{0} / pentagrama {1} / voz {2}",
+      "{0} / portée {1} / voix {2}",
+      "{0} / Notensystem {1} / Stimme {2}",
+      "{0} / 五線 {1} / 声部 {2}"
+    ],
+    "Bez informacji o partii (zapis literowy lub starszy import)": [
+      "No part information (letter notation or older import)",
+      "Sin información de parte (notación de letras o importación antigua)",
+      "Aucune information de partie (notation par lettres ou ancien import)",
+      "Keine Stimmeninformationen (Buchstabennotation oder älterer Import)",
+      "パート情報なし（文字記譜または旧インポート）"
+    ],
+    "Sprawdź zakres czasu i klawiszy.": [
+      "Check the time and key ranges.",
+      "Comprueba los intervalos de tiempo y teclas.",
+      "Vérifiez les plages de temps et de touches.",
+      "Zeit- und Tastenbereiche prüfen.",
+      "時間と鍵盤の範囲を確認してください。"
+    ],
+    "W wybranym zakresie nie ma nut.": [
+      "The selected range contains no notes.",
+      "El intervalo seleccionado no contiene notas.",
+      "La plage sélectionnée ne contient aucune note.",
+      "Der gewählte Bereich enthält keine Noten.",
+      "選択範囲に音符がありません。"
+    ],
+    " Podział rąk został skorygowany ręcznie.": [
+      " Hand assignments were manually corrected.",
+      " Se corrigió manualmente la asignación de manos.",
+      " L'affectation des mains a été corrigée manuellement.",
+      " Handzuordnung manuell korrigiert.",
+      "手の割り当てを手動で修正しました。"
+    ],
+    "Brak pięciolinii MuseScore.": [
+      "MuseScore staff is missing.",
+      "Falta el pentagrama de MuseScore.",
+      "Une portée MuseScore est absente.",
+      "MuseScore-Notensystem fehlt.",
+      "MuseScoreの五線がありません。"
+    ],
+    "Nie można odczytać tonacji starszego pliku MuseScore.": [
+      "Could not read the key signature in the older MuseScore file.",
+      "No se pudo leer la armadura del archivo MuseScore antiguo.",
+      "Impossible de lire l'armure de l'ancien fichier MuseScore.",
+      "Tonart der älteren MuseScore-Datei konnte nicht gelesen werden.",
+      "古いMuseScoreファイルの調号を読み込めません。"
+    ],
+    "Nieprawidłowy głos MuseScore.": [
+      "Invalid MuseScore voice.",
+      "Voz MuseScore no válida.",
+      "Voix MuseScore incorrecte.",
+      "Ungültige MuseScore-Stimme.",
+      "無効なMuseScore声部です。"
+    ],
+    "Nieprawidłowe odwołanie do trioli MuseScore.": [
+      "Invalid MuseScore tuplet reference.",
+      "Referencia de grupo irregular MuseScore no válida.",
+      "Référence de n-olet MuseScore incorrecte.",
+      "Ungültiger MuseScore-Triolenverweis.",
+      "無効なMuseScore連符参照です。"
+    ],
+    "Błędna długość zdarzenia MIDI.": [
+      "Invalid MIDI event length.",
+      "Longitud de evento MIDI no válida.",
+      "Longueur d'événement MIDI incorrecte.",
+      "Ungültige MIDI-Ereignislänge.",
+      "MIDIイベントの長さが無効です。"
+    ],
+    "Błędny nagłówek MIDI.": [
+      "Invalid MIDI header.",
+      "Cabecera MIDI no válida.",
+      "En-tête MIDI incorrect.",
+      "Ungültiger MIDI-Header.",
+      "MIDIヘッダーが無効です。"
+    ],
+    "Obsługiwane MIDI typu 0/1 z czasem PPQ.": [
+      "MIDI types 0/1 with PPQ timing are supported.",
+      "Se admiten MIDI de tipo 0/1 con tiempo PPQ.",
+      "Les MIDI de type 0/1 avec temps PPQ sont pris en charge.",
+      "MIDI Typ 0/1 mit PPQ-Zeitformat wird unterstützt.",
+      "PPQタイミングのMIDIタイプ0/1に対応しています。"
+    ],
+    "Ścieżka {0}": [
+      "Track {0}",
+      "Pista {0}",
+      "Piste {0}",
+      "Spur {0}",
+      "トラック{0}"
+    ],
+    "Brak ścieżki MIDI.": [
+      "MIDI track is missing.",
+      "Falta la pista MIDI.",
+      "Une piste MIDI est absente.",
+      "MIDI-Spur fehlt.",
+      "MIDIトラックがありません。"
+    ],
+    "Ucięta ścieżka MIDI.": [
+      "Truncated MIDI track.",
+      "Pista MIDI incompleta.",
+      "Piste MIDI tronquée.",
+      "Abgeschnittene MIDI-Spur.",
+      "MIDIトラックが途中で切れています。"
+    ],
+    "Brak statusu MIDI.": [
+      "MIDI status is missing.",
+      "Falta el estado MIDI.",
+      "Statut MIDI absent.",
+      "MIDI-Status fehlt.",
+      "MIDIステータスがありません。"
+    ],
+    "Błędne metadane MIDI.": [
+      "Invalid MIDI metadata.",
+      "Metadatos MIDI no válidos.",
+      "Métadonnées MIDI incorrectes.",
+      "Ungültige MIDI-Metadaten.",
+      "MIDIメタデータが無効です。"
+    ],
+    "Nieobsługiwane zdarzenie systemowe MIDI.": [
+      "Unsupported MIDI system event.",
+      "Evento de sistema MIDI no admitido.",
+      "Événement système MIDI non pris en charge.",
+      "Nicht unterstütztes MIDI-Systemereignis.",
+      "未対応のMIDIシステムイベントです。"
+    ],
+    "Nieprawidłowe dane MIDI.": [
+      "Invalid MIDI data.",
+      "Datos MIDI no válidos.",
+      "Données MIDI incorrectes.",
+      "Ungültige MIDI-Daten.",
+      "MIDIデータが無効です。"
+    ],
+    "Zdarzenie przekracza koniec ścieżki MIDI.": [
+      "MIDI event extends beyond the end of the track.",
+      "El evento supera el final de la pista MIDI.",
+      "L'événement dépasse la fin de la piste MIDI.",
+      "MIDI-Ereignis überschreitet das Spurende.",
+      "MIDIイベントがトラックの終端を超えています。"
+    ],
+    "Plik MIDI nie zawiera nut (poza perkusją).": [
+      "The MIDI file has no notes apart from percussion.",
+      "El archivo MIDI solo contiene percusión o está vacío.",
+      "Le fichier MIDI ne contient aucune note hors percussion.",
+      "MIDI-Datei enthält keine Noten außer Schlagzeug.",
+      "MIDIファイルに打楽器以外の音符がありません。"
+    ],
+    "Ręce według nazw ścieżek LH/RH lub Left/Right; bez nazw przybliżony próg C4. Ścieżki i kanały można przypisać ręcznie w Opcje → Podział rąk. Używane pierwsze tempo; zmiany tempa i pedał nie są oceniane.": [
+      "Hands are inferred from LH/RH or Left/Right track names, otherwise approximately split at C4. Assign tracks and channels manually in Options → Hand assignment. Initial tempo is used; tempo changes and pedal are not scored.",
+      "Las manos se deducen de LH/RH o Left/Right; sin nombres, se separan aproximadamente en C4. Puedes asignar pistas y canales en Opciones → Asignación de manos. Se usa el tempo inicial; los cambios y el pedal no se evalúan.",
+      "Les mains sont déduites des noms LH/RH ou Left/Right, sinon séparées autour de C4. Affectez pistes et canaux dans Options → Affectation des mains. Le tempo initial est utilisé; changements de tempo et pédale ne sont pas évalués.",
+      "Hände nach Spurnamen LH/RH oder Left/Right, sonst ungefähr bei C4 getrennt. Spuren und Kanäle unter Optionen → Handzuordnung zuweisen. Anfangstempo wird verwendet; Tempowechsel und Pedal unbewertet.",
+      "LH/RHまたはLeft/Rightのトラック名で手を判定し、名称がなければC4付近で分けます。設定の手の割り当てでトラックとチャンネルを修正できます。最初のテンポを使用し、テンポ変化とペダルは採点しません。"
+    ],
+    "Obsługiwane są formaty MuseScore 1.14, 2.06, 3.x i 4.x. Inny zapis wyeksportuj do MusicXML.": [
+      "MuseScore 1.14, 2.06, 3.x and 4.x are supported. Export other versions to MusicXML.",
+      "Se admiten MuseScore 1.14, 2.06, 3.x y 4.x. Exporta otras versiones a MusicXML.",
+      "MuseScore 1.14, 2.06, 3.x et 4.x sont pris en charge. Exportez les autres versions vers MusicXML.",
+      "MuseScore 1.14, 2.06, 3.x und 4.x werden unterstützt. Andere Versionen nach MusicXML exportieren.",
+      "MuseScore 1.14、2.06、3.x、4.xに対応しています。他のバージョンはMusicXMLに書き出してください。"
+    ],
+    "Brak partytury MuseScore.": [
+      "MuseScore score is missing.",
+      "Falta la partitura MuseScore.",
+      "La partition MuseScore est absente.",
+      "MuseScore-Partitur fehlt.",
+      "MuseScoreの楽譜がありません。"
+    ],
+    "Nieprawidłowa długość taktu MuseScore.": [
+      "Invalid MuseScore measure length.",
+      "Duración de compás MuseScore no válida.",
+      "Durée de mesure MuseScore incorrecte.",
+      "Ungültige MuseScore-Taktlänge.",
+      "MuseScoreの小節の長さが無効です。"
+    ],
+    "Starszy układ głosów MuseScore wymaga eksportu do MusicXML.": [
+      "Older MuseScore voice layouts require a MusicXML export.",
+      "Las voces antiguas de MuseScore requieren exportar a MusicXML.",
+      "Les anciennes dispositions de voix MuseScore exigent un export MusicXML.",
+      "Ältere MuseScore-Stimmenanordnungen erfordern einen MusicXML-Export.",
+      "古いMuseScoreの声部構成はMusicXMLへの書き出しが必要です。"
+    ],
+    "Nieprawidłowa grupa rytmiczna MuseScore.": [
+      "Invalid MuseScore rhythm group.",
+      "Grupo rítmico MuseScore no válido.",
+      "Groupe rythmique MuseScore incorrect.",
+      "Ungültige MuseScore-Rhythmusgruppe.",
+      "MuseScoreのリズムグループが無効です。"
+    ],
+    "Skróty powtórzeń taktów wymagają eksportu do MusicXML z rozwiniętymi powtórzeniami.": [
+      "Measure repeat symbols require a MusicXML export with repeats expanded.",
+      "Los símbolos de repetición de compases requieren exportar a MusicXML con las repeticiones desarrolladas.",
+      "Les symboles de répétition de mesures exigent un export MusicXML avec reprises développées.",
+      "Taktwiederholungszeichen erfordern einen MusicXML-Export mit ausgeschriebenen Wiederholungen.",
+      "小節反復記号は反復を展開したMusicXMLへの書き出しが必要です。"
+    ],
+    "Niezgodny rytm w takcie {0}. Wyeksportuj ten plik do MusicXML.": [
+      "Inconsistent rhythm in bar {0}. Export this file to MusicXML.",
+      "Ritmo incoherente en el compás {0}. Exporta el archivo a MusicXML.",
+      "Rythme incohérent à la mesure {0}. Exportez le fichier vers MusicXML.",
+      "Unstimmiger Rhythmus in Takt {0}. Datei nach MusicXML exportieren.",
+      "第{0}小節のリズムが一致しません。MusicXMLへ書き出してください。"
+    ],
+    "Nuta poza zakresem MIDI.": [
+      "Note outside the MIDI pitch range.",
+      "Nota fuera del rango MIDI.",
+      "Note hors plage MIDI.",
+      "Note außerhalb des MIDI-Tonumfangs.",
+      "MIDI音域外の音符です。"
+    ],
+    "Niezamknięta grupa rytmiczna MuseScore.": [
+      "Unclosed MuseScore rhythm group.",
+      "Grupo rítmico MuseScore sin cerrar.",
+      "Groupe rythmique MuseScore non fermé.",
+      "Nicht abgeschlossene MuseScore-Rhythmusgruppe.",
+      "MuseScoreのリズムグループが閉じられていません。"
+    ],
+    "Partytura MuseScore nie zawiera nut.": [
+      "The MuseScore score contains no notes.",
+      "La partitura MuseScore no contiene notas.",
+      "La partition MuseScore ne contient aucune note.",
+      "MuseScore-Partitur enthält keine Noten.",
+      "MuseScoreの楽譜に音符がありません。"
+    ],
+    "Nieprawidłowa ligatura MuseScore.": [
+      "Invalid MuseScore tie.",
+      "Ligadura de prolongación MuseScore no válida.",
+      "Liaison de prolongation MuseScore incorrecte.",
+      "Ungültiger MuseScore-Haltebogen.",
+      "MuseScoreのタイが無効です。"
+    ],
+    "Nie można odczytać ligatury MuseScore. Wyeksportuj plik do MusicXML.": [
+      "Could not read the MuseScore tie. Export to MusicXML.",
+      "No se pudo leer la ligadura MuseScore. Exporta a MusicXML.",
+      "Impossible de lire la liaison MuseScore. Exportez vers MusicXML.",
+      "MuseScore-Haltebogen konnte nicht gelesen werden. Nach MusicXML exportieren.",
+      "MuseScoreのタイを読めません。MusicXMLへ書き出してください。"
+    ],
+    "Nieciągła ligatura w starszym pliku MuseScore.": [
+      "Discontinuous tie in older MuseScore file.",
+      "Ligadura discontinua en un archivo MuseScore antiguo.",
+      "Liaison discontinue dans l'ancien fichier MuseScore.",
+      "Unterbrochener Haltebogen in älterer MuseScore-Datei.",
+      "古いMuseScoreファイルのタイが不連続です。"
+    ],
+    "Nieprawidłowa ligatura MuseScore 2.06.": [
+      "Invalid MuseScore 2.06 tie.",
+      "Ligadura MuseScore 2.06 no válida.",
+      "Liaison MuseScore 2.06 incorrecte.",
+      "Ungültiger MuseScore-2.06-Haltebogen.",
+      "MuseScore 2.06のタイが無効です。"
+    ],
+    "Powtórzony identyfikator ligatury MuseScore 2.06.": [
+      "Duplicate MuseScore 2.06 tie identifier.",
+      "Identificador de ligadura MuseScore 2.06 duplicado.",
+      "Identifiant de liaison MuseScore 2.06 dupliqué.",
+      "Doppelte MuseScore-2.06-Haltebogenkennung.",
+      "MuseScore 2.06のタイ識別子が重複しています。"
+    ],
+    "Niezakończona ligatura w starszym pliku MuseScore.": [
+      "Unfinished tie in older MuseScore file.",
+      "Ligadura sin terminar en un archivo MuseScore antiguo.",
+      "Liaison inachevée dans l'ancien fichier MuseScore.",
+      "Nicht abgeschlossener Haltebogen in älterer MuseScore-Datei.",
+      "古いMuseScoreファイルのタイが終了していません。"
+    ],
+    "MuseScore: ręce według pięciolinii partii (górna prawa, dolna lewa), niezależnie od wysokości nut. ": [
+      "MuseScore: hands follow the part's staves (upper right, lower left), regardless of pitch. ",
+      "MuseScore: las manos siguen los pentagramas (superior derecha, inferior izquierda), independientemente de la altura. ",
+      "MuseScore : mains selon les portées (supérieure droite, inférieure gauche), quelle que soit la hauteur. ",
+      "MuseScore: Hände nach Notensystem (oben rechts, unten links), unabhängig von der Tonhöhe. ",
+      "MuseScore：音高に関係なく上の五線が右手、下が左手です。"
+    ],
+    "Wczytano partie fortepianu; pozostałe instrumenty pominięto. ": [
+      "Piano parts imported; other instruments omitted. ",
+      "Partes de piano importadas; otros instrumentos omitidos. ",
+      "Parties de piano importées ; autres instruments omis. ",
+      "Klavierstimmen importiert, andere Instrumente ausgelassen. ",
+      "ピアノパートを読み込み、他の楽器を省略しました。"
+    ],
+    "Nie rozpoznano partii fortepianu; wczytano wszystkie partie. ": [
+      "No piano parts recognized; all parts imported. ",
+      "No se reconocieron partes de piano; se importaron todas. ",
+      "Aucune partie de piano détectée ; toutes les parties sont importées. ",
+      "Keine Klavierstimme erkannt, alle Stimmen importiert. ",
+      "ピアノパートを特定できなかったため全パートを読み込みました。"
+    ],
+    "Stałe pierwsze tempo. Repetycje i ozdobniki nie są rozwijane; dynamika i pedał nie są odtwarzane. Podział można poprawić w opcjach.": [
+      "Fixed initial tempo. Repeats and ornaments are not expanded; dynamics and pedal are not played. Correct hand assignment in options.",
+      "Tempo inicial fijo. Las repeticiones y adornos no se desarrollan; se omiten dinámica y pedal. Corrige las manos en opciones.",
+      "Tempo initial fixe. Reprises et ornements non développés ; nuances et pédale non reproduites. Corrigez les mains dans les options.",
+      "Festes Anfangstempo. Wiederholungen und Verzierungen nicht ausgeschrieben; Dynamik und Pedal entfallen. Handzuordnung in Optionen korrigieren.",
+      "最初のテンポを固定します。反復・装飾音の展開や強弱・ペダルの演奏は行いません。設定で手の割り当てを修正できます。"
+    ],
+    "Nieprawidłowa długość nuty MuseScore.": [
+      "Invalid MuseScore note duration.",
+      "Duración de nota MuseScore no válida.",
+      "Durée de note MuseScore incorrecte.",
+      "Ungültige MuseScore-Notenlänge.",
+      "MuseScoreの音符の長さが無効です。"
+    ],
+    "Nieobsługiwana długość nuty MuseScore: {0}.": [
+      "Unsupported MuseScore note duration: {0}.",
+      "Duración de nota MuseScore no admitida: {0}.",
+      "Durée de note MuseScore non prise en charge : {0}.",
+      "Nicht unterstützte MuseScore-Notenlänge: {0}.",
+      "未対応のMuseScore音価：{0}。"
+    ],
+    "Nieprawidłowa liczba kropek nuty.": [
+      "Invalid number of note dots.",
+      "Número de puntillos no válido.",
+      "Nombre de points de prolongation incorrect.",
+      "Ungültige Anzahl an Punktierungen.",
+      "付点の数が無効です。"
+    ],
+    "Nieprawidłowa wartość rytmu MuseScore.": [
+      "Invalid MuseScore rhythm value.",
+      "Valor rítmico MuseScore no válido.",
+      "Valeur rythmique MuseScore incorrecte.",
+      "Ungültiger MuseScore-Rhythmuswert.",
+      "MuseScoreのリズム値が無効です。"
+    ],
+    "Nieprawidłowa liczba w pliku MuseScore.": [
+      "Invalid number in MuseScore file.",
+      "Número no válido en el archivo MuseScore.",
+      "Nombre incorrect dans le fichier MuseScore.",
+      "Ungültige Zahl in MuseScore-Datei.",
+      "MuseScoreファイル内の数値が無効です。"
+    ],
+    "Nieprawidłowy ułamek MuseScore.": [
+      "Invalid MuseScore fraction.",
+      "Fracción MuseScore no válida.",
+      "Fraction MuseScore incorrecte.",
+      "Ungültiger MuseScore-Bruch.",
+      "MuseScoreの分数が無効です。"
+    ],
+    "Wybierz prawidłowy zakres taktów od–do.": [
+      "Select a valid start–end bar range.",
+      "Selecciona un intervalo de compases válido.",
+      "Sélectionnez une plage de mesures valide.",
+      "Gültigen Taktbereich von–bis wählen.",
+      "有効な開始・終了小節を選択してください。"
+    ],
+    "PDF i zdjęcia wymagają OMR. Wyeksportuj nuty do MusicXML, np. przez Audiveris i edytor nut, a potem zaimportuj plik .musicxml lub .mxl.": [
+      "PDFs and photos require OMR. Export the notes to MusicXML, for example using Audiveris and a notation editor, then import the .musicxml or .mxl file.",
+      "Los PDF y fotos necesitan OMR. Exporta las notas a MusicXML, por ejemplo con Audiveris y un editor, e importa el archivo .musicxml o .mxl.",
+      "Les PDF et photos nécessitent l'OMR. Exportez les notes vers MusicXML, par exemple avec Audiveris et un éditeur, puis importez le fichier .musicxml ou .mxl.",
+      "PDFs und Fotos benötigen OMR. Noten etwa mit Audiveris und einem Noteneditor nach MusicXML exportieren, dann .musicxml/.mxl importieren.",
+      "PDFや写真にはOMRが必要です。Audiverisや楽譜エディターでMusicXMLに書き出し、.musicxmlまたは.mxlをインポートしてください。"
+    ],
+    "Brak partytury w archiwum.": [
+      "No score in the archive.",
+      "No hay partitura en el archivo comprimido.",
+      "Aucune partition dans l'archive.",
+      "Keine Partitur im Archiv.",
+      "アーカイブに楽譜がありません。"
+    ],
+    "Brak pliku partytury.": [
+      "Score file is missing.",
+      "Falta el archivo de partitura.",
+      "Le fichier de partition est absent.",
+      "Partiturdatei fehlt.",
+      "楽譜ファイルがありません。"
+    ],
+    "Nie można jednoznacznie wskazać partytury w archiwum MSCZ/MXL.": [
+      "Could not identify a unique score in the MSCZ/MXL archive.",
+      "No se pudo identificar una partitura única en el archivo MSCZ/MXL.",
+      "Impossible d'identifier une partition unique dans l'archive MSCZ/MXL.",
+      "Keine eindeutige Partitur im MSCZ/MXL-Archiv gefunden.",
+      "MSCZ/MXLアーカイブ内の楽譜を一意に特定できません。"
+    ],
+    "Partytura po rozpakowaniu przekracza 8 MB.": [
+      "The extracted score exceeds 8 MB.",
+      "La partitura descomprimida supera los 8 MB.",
+      "La partition décompressée dépasse 8 Mo.",
+      "Entpackte Partitur überschreitet 8 MB.",
+      "展開した楽譜が8 MBを超えています。"
+    ],
+    "Wymagany MusicXML (.musicxml/.mxl) lub MuseScore (.mscz/.mscx).": [
+      "MusicXML (.musicxml/.mxl) or MuseScore (.mscz/.mscx) required.",
+      "Se requiere MusicXML (.musicxml/.mxl) o MuseScore (.mscz/.mscx).",
+      "MusicXML (.musicxml/.mxl) ou MuseScore (.mscz/.mscx) requis.",
+      "MusicXML (.musicxml/.mxl) oder MuseScore (.mscz/.mscx) erforderlich.",
+      "MusicXML（.musicxml/.mxl）またはMuseScore（.mscz/.mscx）が必要です。"
+    ],
+    "Nieprawidłowe divisions.": [
+      "Invalid MusicXML divisions value.",
+      "Valor divisions de MusicXML no válido.",
+      "Valeur divisions MusicXML incorrecte.",
+      "Ungültiger MusicXML-divisions-Wert.",
+      "MusicXMLのdivisions値が無効です。"
+    ],
+    "Nieprawidłowa wysokość nuty.": [
+      "Invalid note pitch.",
+      "Altura de nota no válida.",
+      "Hauteur de note incorrecte.",
+      "Ungültige Tonhöhe.",
+      "音符の音高が無効です。"
+    ],
+    "Partytura nie zawiera nut.": [
+      "The score contains no notes.",
+      "La partitura no contiene notas.",
+      "La partition ne contient aucune note.",
+      "Partitur enthält keine Noten.",
+      "楽譜に音符がありません。"
+    ],
+    "Ręce: w partii wielopięcioliniowej 1 = prawa, 2 = lewa; w pojedynczej: nazwa LH/RH, początkowy klucz, na końcu próg C4. To przypisanie pomocnicze, zwłaszcza przy krzyżowaniu rąk. Korekta: Opcje → Podział rąk. Stałe tempo; repetycje i ozdobniki nie są rozwijane.": [
+      "Hands: in multi-staff parts 1 = right and 2 = left; in single-staff parts, LH/RH name, initial clef, then C4 threshold. Check hand assignments in options, especially when hands cross. Fixed tempo; repeats and ornaments are not expanded.",
+      "Manos: en partes con varios pentagramas, 1 = derecha y 2 = izquierda; en uno solo, nombre LH/RH, clave inicial y umbral C4. Revisa las manos en opciones, especialmente si se cruzan. Tempo fijo; repeticiones y adornos sin desarrollar.",
+      "Mains : parties à plusieurs portées, 1 = droite, 2 = gauche ; une seule portée, nom LH/RH, clé initiale, puis seuil C4. Vérifiez les mains dans les options, surtout en cas de croisement. Tempo fixe ; reprises et ornements non développés.",
+      "Hände: bei mehreren Systemen 1 = rechts, 2 = links; bei einem System Name LH/RH, Anfangsschlüssel, dann C4-Grenze. Handzuordnung besonders bei gekreuzten Händen in Optionen prüfen. Festes Tempo; Wiederholungen und Verzierungen nicht ausgeschrieben.",
+      "複数五線のパートは1＝右手、2＝左手。単一五線の場合はLH/RHの名称、最初の音部記号、次にC4を基準に判定します。特に交差する手は設定で確認してください。固定テンポで、反復・装飾音は展開しません。"
+    ],
+    "Zapis jest zbyt długi.": [
+      "Notation is too long.",
+      "La notación es demasiado larga.",
+      "La notation est trop longue.",
+      "Notation ist zu lang.",
+      "記譜が長すぎます。"
+    ],
+    "Zagnieżdżona szybka sekwencja.": [
+      "Nested fast sequence.",
+      "Secuencia rápida anidada.",
+      "Séquence rapide imbriquée.",
+      "Verschachtelte schnelle Folge.",
+      "高速シーケンスが入れ子になっています。"
+    ],
+    "Niepasujący nawias }.": [
+      "Unmatched closing brace }.",
+      "Llave de cierre } sin pareja.",
+      "Accolade fermante } sans correspondance.",
+      "Nicht zugeordnete schließende Klammer }.",
+      "対応する開始括弧のない } です。"
+    ],
+    "Brakuje nawiasu ] akordu.": [
+      "Missing chord bracket ].",
+      "Falta el corchete ] del acorde.",
+      "Le crochet ] de l'accord manque.",
+      "Akkordklammer ] fehlt.",
+      "和音の閉じ括弧 ] がありません。"
+    ],
+    "Pusty akord.": [
+      "Empty chord.",
+      "Acorde vacío.",
+      "Accord vide.",
+      "Leerer Akkord.",
+      "空の和音です。"
+    ],
+    "Brakuje nawiasu }.": [
+      "Missing closing brace }.",
+      "Falta la llave de cierre }.",
+      "L'accolade fermante } manque.",
+      "Schließende Klammer } fehlt.",
+      "閉じ括弧 } がありません。"
+    ],
+    "Wklej zapis nutowy, np. t y u [qet], bez opisu utworu.": [
+      "Paste notation such as t y u [qet], without the piece description.",
+      "Pega la notación, por ejemplo t y u [qet], sin la descripción de la pieza.",
+      "Collez la notation, par exemple t y u [qet], sans description du morceau.",
+      "Notation wie t y u [qet] ohne Stückbeschreibung einfügen.",
+      "曲の説明を除き、t y u [qet] のような記譜を貼り付けてください。"
+    ],
+    "Rytm umowny: znak = ½ uderzenia, {…} = ¼, -, – i — = pauza. Ręce rozdzielone według wysokości dźwięku.": [
+      "Approximate rhythm: character = ½ beat, {…} = ¼, -, – and — = rest. Hands are split by pitch.",
+      "Ritmo aproximado: carácter = ½ pulso, {…} = ¼, -, – y — = silencio. Las manos se separan por altura.",
+      "Rythme approximatif : caractère = ½ temps, {…} = ¼, -, – et — = silence. Mains réparties selon la hauteur.",
+      "Ungefährer Rhythmus: Zeichen = ½ Schlag, {…} = ¼, -, – und — = Pause. Hände nach Tonhöhe getrennt.",
+      "概算リズム：1文字＝½拍、{…}＝¼拍、-, –, —＝休符。手は音高で分けます。"
+    ],
+    " Pominięte znaki ?: {0}. Nie mają przypisanej wysokości w obsługiwanym mapowaniu; pozostałe nuty akordów zostały zachowane.": [
+      " Skipped ? characters: {0}. They have no pitch in the supported mapping; the other chord notes have been retained.",
+      " Caracteres ? omitidos: {0}. No tienen altura asignada; se conservan las demás notas de los acordes.",
+      " Caractères ? ignorés : {0}. Aucune hauteur associée ; les autres notes des accords sont conservées.",
+      " Übersprungene ?-Zeichen: {0}. Keine zugeordnete Tonhöhe; die übrigen Akkordtöne bleiben erhalten.",
+      " スキップした ? の数：{0}。対応する音高がないため省略し、他の和音の音は保持しています。"
+    ],
+    "Nieznany znak zapisu: {0} (U+{1:X4})": [
+      "Unknown notation character: {0} (U+{1:X4})",
+      "Carácter de notación desconocido: {0} (U+{1:X4})",
+      "Caractère de notation inconnu : {0} (U+{1:X4})",
+      "Unbekanntes Notationszeichen: {0} (U+{1:X4})",
+      "不明な記譜文字：{0}（U+{1:X4}）"
+    ],
+    "Lekcja": [
+      "Lesson",
+      "Lección",
+      "Leçon",
+      "Lektion",
+      "レッスン"
+    ],
+    "Orientacja ekranu": [
+      "Screen orientation",
+      "Orientación de pantalla",
+      "Orientation de l'écran",
+      "Bildschirmausrichtung",
+      "画面の向き"
+    ],
+    "Poziomo": [
+      "Landscape",
+      "Horizontal",
+      "Paysage",
+      "Querformat",
+      "横向き"
+    ],
+    "Pionowo": [
+      "Portrait",
+      "Vertical",
+      "Portrait",
+      "Hochformat",
+      "縦向き"
+    ],
+    "Automatycznie": [
+      "Automatic",
+      "Automática",
+      "Automatique",
+      "Automatisch",
+      "自動"
+    ]
+  }
+}

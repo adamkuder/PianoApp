@@ -1,0 +1,152 @@
+[
+  {
+    "pitch": 21,
+    "source": "A0.ogg",
+    "sha256": "300282045d8b52193531806c7c8e387b4d4aaf52094e2d0f4d3d6e275a8a50d4"
+  },
+  {
+    "pitch": 33,
+    "source": "A1.ogg",
+    "sha256": "5e9352daf24354b416aba1080f89b96695b8b69174810d2506e537296faa3875"
+  },
+  {
+    "pitch": 45,
+    "source": "A2.ogg",
+    "sha256": "0815bcf27821edcaf62dac8841249e3e9a2fdc90f8f53369c167db02b4b0d6d6"
+  },
+  {
+    "pitch": 57,
+    "source": "A3.ogg",
+    "sha256": "5b35a9b77bd3f192cb6cfc6ade81d6bc8b589b540818fff0ad3223b199d0a76f"
+  },
+  {
+    "pitch": 69,
+    "source": "A4.ogg",
+    "sha256": "cdcc20a09e671254b36df895d75085881eba1f46e546bb4e0aaa521ca7f3b175"
+  },
+  {
+    "pitch": 81,
+    "source": "A5.ogg",
+    "sha256": "c240903dc12e992af240ea38c550ee7915247a2f03b1141626695ed7c929e356"
+  },
+  {
+    "pitch": 93,
+    "source": "A6.ogg",
+    "sha256": "25b2fe436de89efdc75a63dd87c01180fe7a4391802a163112ad4f927a0650ac"
+  },
+  {
+    "pitch": 105,
+    "source": "A7.ogg",
+    "sha256": "5d66484d8c2c95fc79ff02837c61fcdd5dd6e088324a499d1117da8b7e544190"
+  },
+  {
+    "pitch": 24,
+    "source": "C1.ogg",
+    "sha256": "6e18f65d2746f397408bc9c169b783c5b023f819534fb646a24416f9c5bb01f1"
+  },
+  {
+    "pitch": 36,
+    "source": "C2.ogg",
+    "sha256": "68fab6a76ca8f38477e21da0cced8f82cb4511352920d9b972026f198e7681d4"
+  },
+  {
+    "pitch": 48,
+    "source": "C3.ogg",
+    "sha256": "8485c3dc9aac616a4e37f2cbeec9af104be214795742d66c12f6acc013451b38"
+  },
+  {
+    "pitch": 60,
+    "source": "C4.ogg",
+    "sha256": "2be981a53705511b8d3d6087a5fa360d676c2f406cc5a6f0698a9c6473fa83a3"
+  },
+  {
+    "pitch": 72,
+    "source": "C5.ogg",
+    "sha256": "9d428f292793d02923912289827527a1bd99ed7d36bf388780519e498d8f3fad"
+  },
+  {
+    "pitch": 84,
+    "source": "C6.ogg",
+    "sha256": "ade52fe2a605b70e752eaf47559be4f495b78d2872f5f1a1a299dfa3617a3be5"
+  },
+  {
+    "pitch": 96,
+    "source": "C7.ogg",
+    "sha256": "8fc9a09e1be46ea109de4766958fd33c8f1fe6992f1498f77351d835b865ac53"
+  },
+  {
+    "pitch": 108,
+    "source": "C8.ogg",
+    "sha256": "dfdcefc1ab0e7fbe2ff8af121ff9a74a7055e7b9eba6ffa497ca744e57d22b1b"
+  },
+  {
+    "pitch": 27,
+    "source": "Ds1.ogg",
+    "sha256": "0696e0731725ecb76526a4a8d4f5c04c241cf0ba21e0381c9a9abeed1a2ebdc0"
+  },
+  {
+    "pitch": 39,
+    "source": "Ds2.ogg",
+    "sha256": "67b2f0226935ce5abffdeafc1bf9192983c14e50c2f6928dd953fc83a8887352"
+  },
+  {
+    "pitch": 51,
+    "source": "Ds3.ogg",
+    "sha256": "d50ede52eadbc11d5ab0459e1005efa01d173114ae11c514605f2e43a7789b27"
+  },
+  {
+    "pitch": 63,
+    "source": "Ds4.ogg",
+    "sha256": "51ef26e11a73aab5ba0b9104f660036a5d6cc23e847c3e18a50cfc334d796062"
+  },
+  {
+    "pitch": 75,
+    "source": "Ds5.ogg",
+    "sha256": "8cf89a06dd01efb3ef4aba33238ddd0ac5d06a3fa995512b98aa2e12b36f800a"
+  },
+  {
+    "pitch": 87,
+    "source": "Ds6.ogg",
+    "sha256": "a78d905588afe818a9e615af970ef360ff4a107d6cf8f49af046fbc58ecc0102"
+  },
+  {
+    "pitch": 99,
+    "source": "Ds7.ogg",
+    "sha256": "5899f8419c46410266eca2feeba61871aeebb2297a8674b88637dd15f8b63bfe"
+  },
+  {
+    "pitch": 30,
+    "source": "Fs1.ogg",
+    "sha256": "99361c6323815e4d1af971e8bbebd75d8c103fe6c0a739fe81f775861b8474d6"
+  },
+  {
+    "pitch": 42,
+    "source": "Fs2.ogg",
+    "sha256": "a61ff7a98f7b81a482052ff6d6cbeb2ed7a882bc9bf2adeb09ca2d711074861a"
+  },
+  {
+    "pitch": 54,
+    "source": "Fs3.ogg",
+    "sha256": "aa77774f7b9bb4d051796fdcfb5a61db6b35c7d9b4e1f0c3df69896dd1b4b015"
+  },
+  {
+    "pitch": 66,
+    "source": "Fs4.ogg",
+    "sha256": "1b75e47f852f215612acfbe3698ede653b01f6cfc5469f4d4c5a8da93d96c34e"
+  },
+  {
+    "pitch": 78,
+    "source": "Fs5.ogg",
+    "sha256": "a23b0e9fab39906a7e6f22b529f93e1e61830540fa18680ad73c8bc353f6cc24"
+  },
+  {
+    "pitch": 90,
+    "source": "Fs6.ogg",
+    "sha256": "1c743220a68139f370086214ef483f9884d61c2d5fb0c40b69e1ca561a2bc142"
+  },
+  {
+    "pitch": 102,
+    "source": "Fs7.ogg",
+    "sha256": "8427b15ce3ce69000c0358648026ce77fc9d5b5a6d5c7d23b71f3e085da245a1"
+  }
+]

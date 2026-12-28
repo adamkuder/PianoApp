@@ -1,0 +1,6 @@
+Bravura music font
+Copyright Steinberg Media Technologies GmbH.
+Source: https://github.com/steinbergmedia/bravura
+File: redist/otf/Bravura.otf (downloaded 2026-11-15, unmodified)
+License: SIL Open Font License 1.1; full text in Bravura-LICENSE.txt.
+SMuFL glyphs and stem anchors are used by the staff renderer.
